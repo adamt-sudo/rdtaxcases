@@ -1,23 +1,10 @@
 import { SiteLink } from "@/components/SiteLink";
 import { usStateJurisdictions, usFederalJurisdiction } from "@/data/jurisdictions";
-import { getCasesForJurisdiction, getUsCases } from "@/data/cases";
-import { countries } from "@/data/countries";
-import { countryHref, US_HOME } from "@/lib/urls";
+import { publishedCountries } from "@/data/published-countries";
 
 export const metadata = {
   alternates: { canonical: "/" },
 };
-
-/** Every country with published cases and its own count: the United States first, then the others by name. */
-function countriesWithCases() {
-  return [
-    { name: "United States", href: US_HOME, count: getUsCases().length },
-    ...countries
-      .map((c) => ({ name: c.name, href: countryHref(c.slug), count: getCasesForJurisdiction("country", c.slug).length }))
-      .filter((c) => c.count > 0)
-      .sort((a, b) => a.name.localeCompare(b.name)),
-  ];
-}
 
 export default function Home() {
   return (
@@ -55,7 +42,7 @@ export default function Home() {
           with more added on an ongoing basis.
         </p>
         <ul className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-3" data-country-list>
-          {countriesWithCases().map((c) => (
+          {publishedCountries().map((c) => (
             <li key={c.href}>
               <SiteLink
                 href={c.href}
@@ -63,7 +50,7 @@ export default function Home() {
               >
                 <h3 className="text-lg font-semibold text-slate-900">{c.name}</h3>
                 <p className="mt-2 text-sm text-slate-600">
-                  {c.count} published case write-up{c.count === 1 ? "" : "s"}
+                  {c.caseCount} published case write-up{c.caseCount === 1 ? "" : "s"}
                 </p>
               </SiteLink>
             </li>

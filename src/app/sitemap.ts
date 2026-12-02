@@ -1,10 +1,10 @@
 import type { MetadataRoute } from "next";
-import { cases, getCasesForJurisdiction } from "@/data/cases";
+import { cases } from "@/data/cases";
 import { usStateJurisdictions } from "@/data/jurisdictions";
-import { countries } from "@/data/countries";
+import { publishedCountries } from "@/data/published-countries";
 import { getPublishedPages } from "@/data/pages";
 import { hubAddress, hubCountries, hubPages } from "@/components/HubPage";
-import { absolute, caseHref, countryHref, stateHref, US_FEDERAL, US_HOME, US_STATES } from "@/lib/urls";
+import { absolute, caseHref, stateHref, US_FEDERAL, US_HOME, US_STATES } from "@/lib/urls";
 
 export const dynamic = "force-static";
 
@@ -16,11 +16,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absolute(US_HOME), lastModified: now, changeFrequency: "weekly", priority: 0.9 },
     { url: absolute(US_STATES), lastModified: now, changeFrequency: "weekly", priority: 0.9 },
     { url: absolute(US_FEDERAL), lastModified: now, changeFrequency: "weekly", priority: 0.9 },
-    // Country pages without a published case are not in the sitemap.
-    ...countries
-      .filter((c) => getCasesForJurisdiction("country", c.slug).length > 0)
+    // Country pages without any published content are not in the sitemap (the USA's is listed above).
+    ...publishedCountries()
+      .filter((c) => c.code !== "us")
       .map((c) => ({
-        url: absolute(countryHref(c.slug)),
+        url: absolute(c.href),
         lastModified: now,
         changeFrequency: "weekly" as const,
         priority: 0.9,

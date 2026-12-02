@@ -6,6 +6,8 @@ import { SiteLink } from "@/components/SiteLink";
 export interface FooterCountry {
   code: string;
   label: string;
+  /** The country's own list page. */
+  href: string;
   links: { label: string; href: string; aria: string }[];
 }
 
@@ -24,7 +26,9 @@ export function FooterLinks({ countries }: { countries: FooterCountry[] }) {
       <ul className="space-y-2">
         {shown.map((c) => (
           <li key={c.code} className="flex flex-wrap items-baseline gap-x-6 gap-y-1">
-            <span className="w-36 font-semibold text-slate-800">{c.label}</span>
+            <SiteLink href={c.href} data-footer-country={c.code} className="w-36 font-semibold text-slate-800 hover:underline">
+              {c.label}
+            </SiteLink>
             <ul className="flex flex-wrap gap-x-6 gap-y-1 font-medium">
               {c.links.map((l) => (
                 <li key={l.href}>

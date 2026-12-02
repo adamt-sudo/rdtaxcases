@@ -154,8 +154,31 @@ for (const f of walk(OUT)) {
   }
 }
 
+// Every country with published content (a case or a glossary, FAQ or legislation page) is in every list of countries: the menu in
+// the header, the header links, the footer and the home page; and the menu offers no country without content.
+{
+  const withContent = new Set(Object.keys(byKind).filter((cc) => Object.values(byKind[cc]).some((a) => a.length)));
+  for (const p of contentPages.filter((x) => x.isCase)) withContent.add(p.address.split("/")[1]);
+  const home = read("index.html");
+  const header = (home.match(/<header[\s\S]*?<\/header>/) || [""])[0];
+  const menu = (header.match(/<select[^>]*data-jurisdiction-menu[\s\S]*?<\/select>/) || [""])[0];
+  const footer = (home.match(/<footer[\s\S]*?<\/footer>/) || [""])[0];
+  const list = (home.match(/<ul[^>]*data-country-list[\s\S]*?<\/ul>/) || [""])[0];
+  const others = [...withContent].filter((cc) => cc !== "us").sort();
+  for (const cc of others) {
+    if (!menu.includes(`value="/${cc}"`)) bad(`country menu: ${cc} has published content and is not offered`);
+    if (!new RegExp(`data-header-country="${cc}"`).test(header)) bad(`header: ${cc} has published content and has no link`);
+  }
+  for (const cc of withContent) {
+    if (!footer.includes(`data-footer-country="${cc}"`)) bad(`footer: ${cc} has published content and is not listed`);
+    if (!list.includes(`href="${SITE}/${cc}"`)) bad(`home page: ${cc} has published content and is not in the list of countries`);
+  }
+  for (const m of menu.matchAll(/<option value="\/([a-z]{2})"/g)) if (!withContent.has(m[1])) bad(`country menu: ${m[1]} is offered but has nothing published`);
+  console.log(`countries with published content: ${[...withContent].sort().join(", ")}: checked in the menu, header, footer and home page.`);
+}
+
 // list pages
-const hubJobs = Object.keys(byKind).flatMap((cc) => [["glossary", "Glossary"], ["faq", "FAQ"], ["legislation", "Legislation"]].map(([kind, label]) => [cc, kind, label]));
+const hubJobs =Object.keys(byKind).flatMap((cc) => [["glossary", "Glossary"], ["faq", "FAQ"], ["legislation", "Legislation"]].map(([kind, label]) => [cc, kind, label]));
 for (const [cc, kind, label] of hubJobs) {
   const addr = `/${cc}/${kind}`;
   const f = path.join(OUT, `${cc}/${kind}.html`);
