@@ -86,7 +86,7 @@ const ROWS: {
   { slug: "fr", name: "France", nativeName: "France", countryCode: "FR", lang: "fr" },
   { slug: "ca", name: "Canada", nativeName: "Canada", countryCode: "CA", lang: "en", locale: "en-CA" },
   { slug: "nz", name: "New Zealand", nativeName: "New Zealand", countryCode: "NZ", lang: "en" },
-  { slug: "gb", name: "United Kingdom", nativeName: "United Kingdom", countryCode: "GB", lang: "en" },
+  { slug: "gb", name: "United Kingdom", nativeName: "United Kingdom", countryCode: "GB", lang: "en", locale: "en-GB" },
   { slug: "au", name: "Australia", nativeName: "Australia", countryCode: "AU", lang: "en" },
   { slug: "sg", name: "Singapore", nativeName: "Singapore", countryCode: "SG", lang: "en" },
   { slug: "ae", name: "United Arab Emirates", nativeName: "الإمارات العربية المتحدة", countryCode: "AE", lang: "en" },

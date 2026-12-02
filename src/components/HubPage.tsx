@@ -15,6 +15,11 @@ const HUBS: Record<Kind, { segment: string; label: string; singular: string; plu
 
 /** The sentence under the title of a list page, by country. */
 function blurb(country: string, kind: Kind, n: number): string {
+  if (country === "gb") {
+    if (kind === "glossary-term") return `Definitions of ${n} UK R&D tax relief terms. Each term has its own page.`;
+    if (kind === "faq-question") return `Answers to ${n} questions about R&D tax relief in the United Kingdom. Each question has its own page.`;
+    return `${n} parts, chapters and sections of UK R&D tax relief legislation, each with its own page.`;
+  }
   if (country === "ca") {
     if (kind === "glossary-term") return `Definitions of ${n} Canadian SR&ED terms. Each term has its own page.`;
     if (kind === "faq-question") return `Answers to ${n} questions about the SR&ED tax credit in Canada. Each question has its own page.`;

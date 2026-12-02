@@ -159,7 +159,8 @@ function formatProblems(rec) {
     }
     const text = plainText(stored);
     const t = text.trim();
-    const refs = SECTION.test(t) ? t : text.match(/(^|\n)\s*(works cited|references)\s*\n/i)?.[2];
+    // a table cell that says "Notes" is a row or column label, not a references section
+    const refs = SECTION.test(t) && block?.type !== "table" ? t : text.match(/(^|\n)\s*(works cited|references)\s*\n/i)?.[2];
     if (refs) blocking.push(`${where} is or holds a "${refs.slice(0, 30)}" section. Remove the references list.`);
     if (/\[cite[^\]]*\]/i.test(text)) blocking.push(`${where} has a [cite: n] marker. Remove it.`);
     if (block && block.type === "paragraph" && (text.length > 6000 || /\n/.test(text))) {
@@ -215,10 +216,10 @@ for (const ch of pageChanges) {
   if (typeof rec.description !== "string" || !rec.description.trim()) blocking.push(`The field "${FIELD_LABELS.description}" is empty.`);
   else if (rec.description.length > 155) blocking.push(`The meta description is ${rec.description.length} characters. At most 155.`);
   if (!Array.isArray(rec.body) || !rec.body.length) blocking.push(`The page has no text: fill in the "${FIELD_LABELS.htmlBody}" or add text blocks.`);
-  for (const { where, text: stored, markup } of textsOf(rec).filter((t) => t.where !== "the header fields")) {
+  for (const { where, text: stored, markup, block } of textsOf(rec).filter((t) => t.where !== "the header fields")) {
     if (markup) for (const m of new Set(inlineProblems(stored))) blocking.push(`${where}: ${m}.`);
     const t = plainText(stored).trim();
-    if (SECTION.test(t)) blocking.push(`${where} is a "${t.slice(0, 30)}" section. Remove the references list.`);
+    if (SECTION.test(t) && block?.type !== "table") blocking.push(`${where} is a "${t.slice(0, 30)}" section. Remove the references list.`);
     if (/\[cite[^\]]*\]/i.test(t)) blocking.push(`${where} has a [cite: n] marker. Remove it.`);
   }
   const before0 = ch.status === "A" ? null : readAtBase(ch.file);
