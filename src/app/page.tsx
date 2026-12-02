@@ -1,10 +1,23 @@
 import { SiteLink } from "@/components/SiteLink";
 import { usStateJurisdictions, usFederalJurisdiction } from "@/data/jurisdictions";
-import { cases } from "@/data/cases";
+import { getCasesForJurisdiction, getUsCases } from "@/data/cases";
+import { countries } from "@/data/countries";
+import { countryHref, US_HOME } from "@/lib/urls";
 
 export const metadata = {
   alternates: { canonical: "/" },
 };
+
+/** Every country with published cases and its own count: the United States first, then the others by name. */
+function countriesWithCases() {
+  return [
+    { name: "United States", href: US_HOME, count: getUsCases().length },
+    ...countries
+      .map((c) => ({ name: c.name, href: countryHref(c.slug), count: getCasesForJurisdiction("country", c.slug).length }))
+      .filter((c) => c.count > 0)
+      .sort((a, b) => a.name.localeCompare(b.name)),
+  ];
+}
 
 export default function Home() {
   return (
@@ -35,15 +48,35 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="mx-auto w-full max-w-6xl px-6 pt-16">
+        <h2 className="text-xl font-semibold text-slate-900">Cases by country</h2>
+        <p className="mt-2 max-w-3xl text-sm text-slate-600">
+          Case write-ups drawn from real, verified R&amp;D tax credit decisions,
+          with more added on an ongoing basis.
+        </p>
+        <ul className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-3" data-country-list>
+          {countriesWithCases().map((c) => (
+            <li key={c.href}>
+              <SiteLink
+                href={c.href}
+                className="block rounded-lg border border-slate-200 p-6 shadow-sm transition hover:border-blue-300 hover:shadow-md"
+              >
+                <h3 className="text-lg font-semibold text-slate-900">{c.name}</h3>
+                <p className="mt-2 text-sm text-slate-600">
+                  {c.count} published case write-up{c.count === 1 ? "" : "s"}
+                </p>
+              </SiteLink>
+            </li>
+          ))}
+        </ul>
+      </section>
+
       <section className="mx-auto w-full max-w-6xl px-6 py-16">
         <h2 className="text-xl font-semibold text-slate-900">
           United States
         </h2>
         <p className="mt-2 max-w-3xl text-sm text-slate-600">
-          {usStateJurisdictions.length} states plus the federal jurisdiction,
-          featuring {cases.length} published case write-up
-          {cases.length === 1 ? "" : "s"} drawn from real, verified R&amp;D
-          tax credit decisions, with more added on an ongoing basis.
+          {usStateJurisdictions.length} states plus the federal jurisdiction.
         </p>
 
         <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2">
