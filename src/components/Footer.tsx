@@ -1,6 +1,7 @@
 import { SiteLink } from "@/components/SiteLink";
 import { FooterLinks, type FooterCountry } from "@/components/FooterLinks";
-import { hubAddress, hubCountries } from "@/components/HubPage";
+import { hubAddress, hubPages } from "@/components/HubPage";
+import { publishedCountries } from "@/data/published-countries";
 
 const KINDS = [
   { kind: "glossary-term", label: "Glossary" },
@@ -12,13 +13,18 @@ const KINDS = [
 const FOOTER_LABEL: Record<string, string> = { us: "USA" };
 
 export function Footer() {
-  // every country that has glossary, FAQ or legislation pages: a new country appears here by having pages
-  const countries: FooterCountry[] = hubCountries().map((c) => {
+  // every country with published content: its list page, and its glossary, FAQ and legislation lists where it has such pages
+  const countries: FooterCountry[] = publishedCountries().map((c) => {
     const label = FOOTER_LABEL[c.code] ?? c.name;
     return {
       code: c.code,
       label,
-      links: KINDS.map((k) => ({ label: k.label, href: hubAddress(c.code, k.kind), aria: `${label} ${k.label}` })),
+      href: c.href,
+      links: KINDS.filter((k) => hubPages(c.code, k.kind).length > 0).map((k) => ({
+        label: k.label,
+        href: hubAddress(c.code, k.kind),
+        aria: `${label} ${k.label}`,
+      })),
     };
   });
   return (

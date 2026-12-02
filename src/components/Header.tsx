@@ -2,8 +2,11 @@ import Image from "next/image";
 import { SiteLink } from "@/components/SiteLink";
 import { CountryDropdown } from "./CountryDropdown";
 import { swansonReedContact } from "@/data/contact";
+import { publishedCountries } from "@/data/published-countries";
 
 export function Header() {
+  // the countries besides the USA (which has its two links): every one with published content
+  const others = publishedCountries().filter((c) => c.code !== "us");
   return (
     <header className="border-b border-slate-200 bg-white">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-4">
@@ -30,6 +33,16 @@ export function Header() {
           >
             USA Federal
           </SiteLink>
+          {others.map((c) => (
+            <SiteLink
+              key={c.code}
+              href={c.href}
+              data-header-country={c.code}
+              className="text-sm font-medium text-slate-700 hover:text-blue-700"
+            >
+              {c.name}
+            </SiteLink>
+          ))}
           <SiteLink
             href="/search"
             className="text-sm font-medium text-slate-700 hover:text-blue-700"
@@ -56,7 +69,7 @@ export function Header() {
           >
             Book a Call
           </a>
-          <CountryDropdown />
+          <CountryDropdown countries={others.map((c) => ({ name: c.name, href: c.href }))} />
         </nav>
       </div>
     </header>
