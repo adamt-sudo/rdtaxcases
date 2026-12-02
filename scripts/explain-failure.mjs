@@ -12,7 +12,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const siteMap = JSON.parse(fs.readFileSync(path.join(ROOT, "content", "site-map.json"), "utf8"));
-const COUNTRY = { us: "USA", ca: "Canada" };
+const COUNTRY = { us: "USA", ca: "Canada", gb: "United Kingdom" };
 const SECTION = { glossary: "glossary", faq: "FAQ", legislation: "legislation" };
 
 const readJson = (rel) => {
@@ -32,6 +32,7 @@ export function whereInEditor(file) {
       rec?.jurisdictionGroup === "usa-federal" ? "USA federal cases"
       : rec?.jurisdictionGroup === "usa-states" ? "USA state cases"
       : rec?.jurisdictionSlug === "ca" ? "Canada cases"
+      : rec?.jurisdictionSlug === "gb" ? "United Kingdom cases"
       : "Country cases (other countries)";
     return { list, name: rec?.title ?? c[1], slug: c[1] };
   }

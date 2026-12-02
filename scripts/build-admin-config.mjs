@@ -209,12 +209,13 @@ const countrySelect = {
   name: "jurisdictionSlug",
   widget: "select",
   options: [...countries]
-    .filter((c) => c.slug !== "ca") // Canada has its own list ("Canada cases"), so a case cannot land in the wrong country
+    .filter((c) => !["ca", "gb"].includes(c.slug)) // Canada and the UK have their own lists, so a case cannot land in the wrong country
     .sort((a, b) => a.name.localeCompare(b.name))
     .map((c) => ({ label: c.name, value: c.slug })),
 };
 
 const canadaHidden = { label: "Country", name: "jurisdictionSlug", widget: "hidden", default: "ca" };
+const ukHidden = { label: "Country", name: "jurisdictionSlug", widget: "hidden", default: "gb" };
 
 const caseCollection = (name, label, group, slugField, description, extra = {}) => ({
   name,
@@ -236,7 +237,7 @@ const caseCollection = (name, label, group, slugField, description, extra = {}) 
 // ---- glossary, FAQ and legislation pages (content/pages/<cc>/<folder>/<slug>.json), one list per country and section.
 // ONE place to say which countries the editor offers them for: add a country code here (its section folders and language come
 // from content/site-map.json, its name from src/data/countries.ts) and its three lists appear. Italy: add "it".
-const PAGE_COUNTRIES = ["us", "ca"];
+const PAGE_COUNTRIES = ["us", "ca", "gb"];
 const siteMap = JSON.parse(fs.readFileSync(path.join(ROOT, "content", "site-map.json"), "utf8"));
 const SECTIONS = [
   { key: "glossary", kind: "glossary-term", label: "glossary", one: "glossary term" },
@@ -349,11 +350,19 @@ const config = {
       { filter: { field: "jurisdictionSlug", value: "ca" }, countryCode: "CA" },
     ),
     caseCollection(
+      "uk",
+      "United Kingdom cases",
+      "country",
+      ukHidden,
+      "Cases from United Kingdom courts and tribunals. The address is /gb/<slug>: type the slug without /gb/.",
+      { filter: { field: "jurisdictionSlug", value: "gb" }, countryCode: "GB" },
+    ),
+    caseCollection(
       "countries",
       "Country cases (other countries)",
       "country",
       countrySelect,
-      "Cases from other countries (Canada has its own list). The text is written in the language of the decision.",
+      "Cases from other countries (Canada and the United Kingdom have their own lists). The text is written in the language of the decision.",
     ),
     ...PAGE_COUNTRIES.flatMap((cc) => SECTIONS.map((s) => pageCollection(cc, s))),
     {

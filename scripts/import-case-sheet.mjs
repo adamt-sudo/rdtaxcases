@@ -71,6 +71,13 @@ for (const r0 of rows) {
     continue;
   }
   if (duplicates.has(r.line)) continue; // handled after the loop
+  // an address that was renamed or merged (scripts/rename-case.mjs, --duplicate) is not created again
+  const histPath = path.join(ROOT, "content", "slug-history.json");
+  const movedTo = fs.existsSync(histPath) ? JSON.parse(fs.readFileSync(histPath, "utf8")).countryRenames?.[r.address] : undefined;
+  if (movedTo) {
+    result.held.push({ line: r.line, title: r.title, reason: `the address ${r.address} was changed to ${movedTo}: put the new address in the sheet` });
+    continue;
+  }
   if (r.problems.length) {
     result.held.push({ line: r.line, title: r.title, reason: r.problems.join("; ") });
     continue;

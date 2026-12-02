@@ -1,0 +1,1967 @@
+{
+  "kind": "faq-question",
+  "country": "gb",
+  "title": "HMRC R&D Claim Advance Notification Rules - UK FAQ",
+  "keyPhrase": "HMRC R&D claim advance notification",
+  "description": "Do you need to tell HMRC before claiming? Learn UK HMRC R&D claim advance notification rules, six-month deadlines, and exemptions for first-time claimants.",
+  "summary": "HMRC requires advance notification of R&D claims: for accounting periods beginning on or after 1 April 2023, UK companies must submit a Claim Notification Form within six months of the period of account ending, unless they made a valid claim in the previous three years or file the claim within that window. Missing the deadline bars the claim. The government announced at Budget 2026 that it proposes to remove the claim notification requirement for R&D claims made on or after 1 April 2027; the requirement continues to apply in the meantime.",
+  "language": "en-GB",
+  "status": "published",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "HMRC requires advance notification of R&D claims: for accounting periods beginning on or after 1 April 2023, UK companies must submit a Claim Notification Form within six months of the period of account ending, unless they made a valid claim in the previous three years or file the claim within that window. Missing the deadline bars the claim. The government announced at Budget 2026 that it proposes to remove the claim notification requirement for R&D claims made on or after 1 April 2027; the requirement continues to apply in the meantime."
+    },
+    {
+      "type": "paragraph",
+      "text": "This report delivers a comprehensive legal, technical, and financial audit of the United Kingdom's Research and Development (R&D) tax relief and expenditure credit regime as governed by the Corporation Tax Act 2009 (CTA 2009), the Corporation Tax Act 2010 (CTA 2010), the Capital Allowances Act 2001 (CAA 2001), the Finance Act 1998 (FA 1998), the Finance Act 2007 (FA 2007), the Finance Act 2009 (FA 2009), the Finance Act 2021 (FA 2021), the Finance Act 2023 (FA 2023), the Finance (No. 2) Act 2023 (F(No. 2)A 2023), the Finance Act 2024 (FA 2024), and the Finance Act 2025 (FA 2025)."
+    },
+    {
+      "type": "paragraph",
+      "text": "For accounting periods beginning on or after 1 April 2024, the United Kingdom replaced its bifurcated legacy Small and Medium-sized Enterprise (SME) and <a href=\"/gb/glossary/research-and-development-expenditure-credit-rdec\">Research and Development Expenditure Credit (RDEC)</a> schemes with two reformed statutory frameworks under Part 13 of CTA 2009, enacted by Schedule 1 to the Finance Act 2024. Under the <strong>Merged R&D Expenditure Credit (Merged RDEC) Scheme</strong> (<a href=\"/gb/legislation/cta-2009-part-13-chapter-1a\">Part 13, Chapter 1A</a> of CTA 2009), trading companies of all sizes chargeable to UK Corporation Tax may claim an above-the-line taxable expenditure credit of <strong>20%</strong> of qualifying R&D expenditure (or <strong>49%</strong> for ring-fence oil and gas trades). After Corporation Tax, the Merged RDEC delivers a net benefit of <strong>15%</strong> for companies paying the 25% main rate, <strong>14.7%</strong> for companies in the 26.5% marginal relief band (augmented profits between £50,000 and £250,000), and <strong>16.2%</strong> for companies subject to the 19% small profits rate or in a <a href=\"/gb/glossary/loss-making-company\">loss-making position</a> (where the Step 2 notional tax deduction applies the 19% small profits rate). Alternatively, under <strong>Enhanced R&D Intensive Support (ERIS)</strong> (Part 13, Chapter 2 of CTA 2009), loss-making SMEs whose relevant R&D expenditure constitutes at least <strong>30%</strong> of total relevant expenditure (aggregating worldwide connected companies, or qualifying under a one-year grace period) may claim an additional deduction of <strong>86%</strong> (a total deduction of <strong>186%</strong>) and a tax-free payable credit of <strong>14.5%</strong> of the <a href=\"/gb/glossary/surrenderable-loss\">surrenderable loss</a>, yielding an effective cash return of up to <strong>26.97%</strong> of qualifying expenditure."
+    },
+    {
+      "type": "paragraph",
+      "text": "Alongside these structural rate and scheme reforms, Parliament and HMRC enacted stringent anti-abuse, territoriality, and procedural compliance gates across F(No. 2)A 2023, FA 2024, and FA 2025. First, under <strong>section 1138A and section 1132A of CTA 2009</strong>, relief for third-party contractor payments and <a href=\"/gb/glossary/externally-provided-workers-epws\">externally provided workers (EPWs)</a> is restricted to UK-based R&D or UK PAYE/NIC-liable earnings unless strict geographical, environmental, social, or regulatory conditions make it wholly unreasonable to replicate the R&D in the UK—with an exemption for Northern Ireland ERIS claimants subject to three-year EU <em>de minimis</em> State aid ceilings. Second, under rewritten <strong>section 1133 of CTA 2009</strong>, the right to claim for contracted-out R&D vests in the customer who intended or contemplated that R&D of that sort would be undertaken when entering into the contract, unless the customer is an \"irrelievable client\" (an ineligible company or a person not acting in the course of a trade within the charge to UK tax). Third, under the claim notification and additional information rules introduced by <strong>F(No. 2)A 2023</strong>, <a href=\"/gb/glossary/first-time-claimant\">first-time or returning claimants</a> must file an electronic <strong>Claim Notification Form (CNF)</strong> within six months after the end of the period of account, and <em>all</em> claimants must submit an online <strong>Additional Information Form (AIF)</strong> before or on the same day as (and strictly prior to) the Company Tax Return (CT600), failing which the claim is statutorily invalid and subject to summary removal by HMRC."
+    },
+    {
+      "type": "heading",
+      "text": "1. Legislative Evolution and Structural Architecture of the UK R&D Tax Regime"
+    },
+    {
+      "type": "subheading",
+      "text": "1.1 Historical Trajectory and Policy Rationale"
+    },
+    {
+      "type": "paragraph",
+      "text": "The United Kingdom's statutory tax incentives for <a href=\"/gb/glossary/research-and-development-rd\">research and development</a> are designed to overcome a recognised economic market failure—namely, positive knowledge externalities that cause private enterprises to underinvest in scientific and technological innovation relative to the socially optimal level. Prior to April 2024, the UK framework operated as a dual-track system codified in the <a href=\"/gb/glossary/corporation-tax-act-2009-cta-2009\">Corporation Tax Act 2009</a> (with the above-the-line expenditure credit introduced by the Finance Act 2013). Under that legacy architecture, SMEs claimed an <a href=\"/gb/glossary/enhanced-deduction\">enhanced deduction</a> from taxable profits and a payable tax credit under Part 13, Chapter 2 of CTA 2009, whilst large companies (and SMEs undertaking subsidised or subcontracted R&D) claimed an above-the-line taxable expenditure credit under Part 3, Chapter 6A of CTA 2009."
+    },
+    {
+      "type": "paragraph",
+      "text": "Between 2021 and 2025, following HM Treasury's <em>R&D Tax Reliefs Review</em> and extensive consultation on compliance, error, and international competitiveness, Parliament enacted a comprehensive four-stage legislative overhaul across successive Finance Acts. First, the <strong>Finance Act 2021</strong> realigned the baseline Corporation Tax system with effect from 1 April 2023 by increasing the main rate of <a href=\"/gb/glossary/corporation-tax\">Corporation Tax</a> from 19% to <strong>25%</strong> for companies with augmented profits exceeding £250,000, while reintroducing a <strong>19% small profits rate</strong> for companies with augmented profits up to £50,000 and a marginal relief fraction of <strong>3/200</strong> (yielding an effective marginal tax rate of <strong>26.5%</strong>) for augmented profits between £50,000 and £250,000. The 2021 reforms also applied the <a href=\"/gb/faq/paye-nic-cap-payable-rd-credit\">PAYE and National Insurance contributions (NIC) cap</a> to SME payable credits for accounting periods beginning on or after 1 April 2021."
+    },
+    {
+      "type": "paragraph",
+      "text": "Second, the <strong>Finance Act 2023</strong> (which received Royal Assent on 10 January 2023) rebalanced the headline relief rates for expenditure incurred on or after <strong>1 April 2023</strong>. The RDEC rate was increased from 13% to <strong>20%</strong>, while the legacy SME additional deduction was reduced from 130% to <strong>86%</strong> and the standard SME payable credit rate was reduced from 14.5% to <strong>10%</strong>."
+    },
+    {
+      "type": "paragraph",
+      "text": "Third, <strong>Schedule 1 to the Finance (No. 2) Act 2023</strong> (which received Royal Assent on 11 July 2023) modernised the scope of qualifying expenditure and introduced mandatory compliance gates for accounting periods beginning on or after 1 April 2023, with the <a href=\"/gb/faq/additional-information-form-aif-rd\">Additional Information Form</a> requirement applying to claims made on or after <strong>8 August 2023</strong>. Schedule 1 expanded qualifying expenditure to include <a href=\"/gb/faq/cloud-computing-data-licence-costs-rd\"><strong>data licences</strong> and <strong>cloud computing services</strong></a>, introduced mandatory <strong>Claim Notifications</strong> within six months of the end of the period of account, enacted the mandatory <strong>Additional Information Form</strong> and HMRC's power to remove claims made in error, introduced SME transition grace periods, and codified the universal \"paid before claim\" condition."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fourth, <strong>Schedule 1 to the Finance Act 2024</strong> abolished the separate Part 3, Chapter 6A RDEC regime and unified the UK R&D tax landscape within <strong>Part 13 of CTA 2009</strong> for accounting periods beginning on or after <strong>1 April 2024</strong>. Schedule 1 inserted <strong>Chapter 1A</strong> to establish the <strong>Merged RDEC Scheme</strong> at a 20% credit rate for companies of all sizes, and amended <strong>Chapter 2</strong> to establish <strong><a href=\"/gb/faq/enhanced-rd-intensive-support-eris\">Enhanced R&D Intensive Support (ERIS)</a></strong> for loss-making SMEs meeting a <strong>30% R&D intensity threshold</strong> (while Schedule 1 also retroactively enacted the 14.5% payable credit rate for SMEs meeting a 40% intensity threshold on expenditure incurred from 1 April 2023 in accounting periods beginning before 1 April 2024). Subsequently, the <strong><a href=\"/gb/glossary/finance-act\">Finance Act 2025</a></strong> replaced the earlier regulations governing <strong>Northern Ireland ERIS (NI ERIS)</strong> with primary legislation, effective for claims made on or after 30 October 2024, governing overseas expenditure exemptions and three-year EU <em>de minimis</em> State aid limits."
+    },
+    {
+      "type": "subheading",
+      "text": "1.2 Master Statutory and Regulatory Mapping"
+    },
+    {
+      "type": "paragraph",
+      "text": "The table below maps the primary statutory provisions of CTA 2009, CTA 2010, CAA 2001, and FA 1998 to their core legal functions."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Legal / Operational Domain",
+        "Primary Legislation Citation",
+        "Core Legal Function"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "<strong>Substantive Definition of R&D</strong>",
+            "CTA 2010, s. 1138; CTA 2009, ss. 1041–1042",
+            "Defines R&D by reference to GAAP and DSIT Guidelines; includes pure mathematics from 1 April 2023; excludes oil & gas exploration."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Part 13 Overview & Non-Overlap</strong>",
+            "CTA 2009, <a href=\"/gb/legislation/cta-2009-part-13-chapter-1\">Part 13, Ch. 1</a>, ss. 1039–1040ZA",
+            "Sets out Part 13 architecture; <a href=\"/gb/legislation/cta-2009-section-1040\">s. 1040</a> prohibits claiming ERIS (Ch. 2) and Merged RDEC (Ch. 1A) on the same expenditure."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Merged RDEC Entitlement & Rate</strong>",
+            "CTA 2009, Part 13, Ch. 1A, ss. 1042A–1042C, 1042G",
+            "Establishes 20% credit rate (49% for ring-fence oil and gas trades) for accounting periods starting on/after 1 April 2024."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Merged RDEC Qualifying Spend</strong>",
+            "CTA 2009, Part 13, Ch. 1A, ss. 1042D–1042F",
+            "Covers in-house R&D, contracted-out R&D, and contractor work for irrelievable clients."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Merged RDEC 7-Step Redemption</strong>",
+            "CTA 2009, Part 13, Ch. 1A, ss. 1042H–1042O",
+            "Treats credit as <a href=\"/gb/glossary/taxable-receipt\">taxable trading receipt</a>; governs 7-step redemption, Step 2 notional tax, and group surrender."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>ERIS Entitlement & 30% Intensity</strong>",
+            "CTA 2009, Part 13, Ch. 2, ss. 1044–1045ZA, 1054, 1058",
+            "Provides 86% additional deduction + 14.5% payable credit for loss-making SMEs with &gt;=30% R&D intensity (40% in 2023–24 transitional period)."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>ERIS Qualifying Expenditure</strong>",
+            "CTA 2009, Part 13, Ch. 2, ss. 1051–1053A",
+            "Harmonises Chapter 2 qualifying expenditure across in-house R&D, <a href=\"/gb/legislation/cta-2009-section-1053\">contracted-out R&D</a>, and work for irrelievable clients."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>PAYE/NIC Cap & IP Exemption</strong>",
+            "CTA 2009, Part 13, Ch. 8, ss. 1112B–1112E",
+            "Caps payable credit at £20,000 + 300% of relevant PAYE/NIC liabilities; exempts active IP creation/management with &lt;=15% connected spend."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Going Concern & Payment Blocks</strong>",
+            "CTA 2009, Part 13, Ch. 8, ss. 1112F–1112H",
+            "Requires published accounts prepared on a going concern basis (allowing a group transfer disregard) and governs payment conditions."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Northern Ireland ERIS (NI ERIS)</strong>",
+            "CTA 2009, Part 13, Ch. 8; FA 2025",
+            "Exempts NI SMEs under ERIS from overseas contractor/EPW limits subject to 3-year EU <em>de minimis</em> ceilings; allows an opt-out for companies with no trade in goods or electricity."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>SME Statutory Definition</strong>",
+            "CTA 2009, Part 13, Ch. 9, ss. 1119–1122",
+            "Sets SME limits (&lt;500 staff, and &lt;=€100m turnover or &lt;=€86m balance sheet); s. 1120A & s. 1120B preserve SME status on related growth or SME acquisition."
+          ]
+        },
+        {
+          "cells": [
+            "<strong><a href=\"/gb/faq/eligible-staff-costs-rd-claim\">Staffing Costs</a></strong>",
+            "CTA 2009, Part 13, Ch. 9, ss. 1123–1124",
+            "Covers salaries, bonuses, secondary Class 1 NICs, pension contributions, and qualifying reimbursed employee job expenses; excludes benefits in kind."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Software, Data, Cloud & Consumables</strong>",
+            "CTA 2009, Part 13, Ch. 9, ss. 1125–1126B",
+            "Covers software, data licences, cloud computing, and consumables; excludes data/cloud on QIAs and consumables in goods sold."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Externally Provided Workers (EPWs)</strong>",
+            "CTA 2009, Part 13, Ch. 9, ss. 1127–1132A",
+            "65% where unconnected or, where connected or a joint election is made, the lower of the payment and the provider's relevant costs; restricted from 1 April 2024 to \"qualifying earnings\" subject to UK PAYE/NIC or within the overseas exception."
+          ]
+        },
+        {
+          "cells": [
+            "<strong><a href=\"/gb/faq/subcontractor-costs-merged-rd-scheme\">Contracted-Out R&D & Contractors</a></strong>",
+            "CTA 2009, Part 13, Ch. 9, ss. 1133–1136",
+            "Defines contracted-out R&D by customer intention or contemplation; 65% where unconnected or, where connected or a joint election is made, the lower of the payment and the contractor's relevant costs."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Overseas Expenditure Restrictions</strong>",
+            "CTA 2009, Part 13, Ch. 9, ss. 1138A–1138B",
+            "Restricts contractor/EPW spend to UK unless necessary conditions do not exist in UK and are wholly unreasonable to replicate; excludes expenditure attributable to exempt foreign permanent establishments."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Payment Condition & Clinical Trials</strong>",
+            "CTA 2009, Part 13, Ch. 9, ss. 1139A, 1140",
+            "Requires actual payment prior to submitting claim; covers payments to clinical trial subjects/volunteers."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Ineligible Companies</strong>",
+            "CTA 2009, Part 13, Ch. 9, s. 1142",
+            "Excludes ineligible companies from claiming under Chapter 1A or Chapter 2, while allowing contractors to claim when working for them."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Claim Notification & AIF Procedural Rules</strong>",
+            "CTA 2009, ss. 1142A–1142B; FA 1998, Sch. 18, paras. 83E–83EB",
+            "Mandates CNF within 6 months of period of account end, AIF on/before CT600 filing, and 2-year claim limit."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>R&D Capital Allowances (RDAs)</strong>",
+            "CAA 2001, Part 6, ss. 437–451",
+            "Grants 100% first-year allowance on capital expenditure for R&D facilities/plant (excluding land and IP rights; includes oil & gas appraisal)."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Patent Box & Nexus Fraction</strong>",
+            "CTA 2010, ss. 357BLA–357BLB, 357CG, 357P, 357PA",
+            "Applies 10% CT rate to patented IP profits scaled by the R&D nexus fraction (D + S1) × 1.3 / (D + S1 + S2 + A)."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "2. Scientific and Technological Eligibility: Section 1138 CTA 2010 and the DSIT Guidelines"
+    },
+    {
+      "type": "subheading",
+      "text": "2.1 The Statutory Delegation Mechanism"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unlike tax jurisdictions that define eligible research activities exhaustively within primary tax statutes, the United Kingdom employs a delegated statutory framework. Across the Corporation Tax Acts, <strong><a href=\"/gb/legislation/cta-2009-section-1041\">section 1041</a> of CTA 2009</strong> directs that \"research and development\" has the meaning given by <strong>section 1138 of the Corporation Tax Act 2010</strong>. Under section 1138 of CTA 2010, research and development means activities that fall to be treated as research and development in accordance with <strong><a href=\"/gb/glossary/generally-accepted-accounting-practice-gaap\">generally accepted accounting practice (GAAP)</a></strong> for UK companies or International Accounting Standards (IAS) accounts. However, regulations made by HM Treasury under section 1006 of the Income Tax Act 2007, which also apply for Corporation Tax purposes, specify activities that are, or are not, to be treated as \"research and development\" for tax purposes. Oil and gas exploration and appraisal are excluded from the definition of R&D unless expressly provided otherwise (as in Part 6 of CAA 2001 for R&D capital allowances). Furthermore, <strong><a href=\"/gb/legislation/cta-2009-section-1042\">section 1042</a> of CTA 2009</strong> requires that the R&D be \"relevant research and development\"—meaning R&D related to a trade carried on by the company, or from which it is intended that a trade to be carried on by the company will be derived (including R&D which may lead to or facilitate an extension of the trade, and medical R&D having a special relation to the welfare of workers employed in the trade)."
+    },
+    {
+      "type": "paragraph",
+      "text": "HM Treasury exercised this regulatory power through the <em>Research and Development (Prescribed Activities) Regulations 2004</em> (<strong>SI 2004/712</strong>) and subsequently the <em>Research and Development (Prescribed Activities) Regulations 2023</em> (<strong>SI 2023/293</strong>), which revoked the 2004 Regulations with effect for accounting periods beginning after 31 March 2023. These regulations stipulate that an activity is <a href=\"/gb/faq/uk-rd-tax-definition\">R&D for tax purposes</a> if and only if it falls to be treated as such in accordance with the <em>Guidelines on the Meaning of Research and Development for Tax Purposes</em> issued initially by the Secretary of State for Trade and Industry on 5 March 2004 (formerly known as the DTI or BEIS Guidelines) and updated in guidelines published by the <strong>Department for Science, Innovation and Technology (DSIT)</strong> on <strong>7 March 2023</strong>. Because these regulations give them legal effect, the DSIT Guidelines are not merely advisory administrative guidance: they determine what is R&D for tax purposes, and the <a href=\"/gb/glossary/first-tier-tribunal-ftt\">First-tier Tribunal</a> applies them directly when deciding R&D appeals."
+    },
+    {
+      "type": "subheading",
+      "text": "2.2 The Four-Part Legal Test Under the DSIT Guidelines"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under the DSIT Guidelines, every qualifying R&D claim must satisfy four cumulative legal conditions:"
+    },
+    {
+      "type": "subheading",
+      "text": "1. Existence of a Systematic Project"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong>paragraph 3</strong> of the DSIT Guidelines, R&D for tax purposes takes place when a <strong>project</strong> seeks to achieve an <a href=\"/gb/faq/advance-in-science-or-technology\">advance in science or technology</a>. A project is a defined piece of work with a clear objective, start date, and end date involving a process of systematic investigation or experimentation designed to resolve <a href=\"/gb/faq/scientific-or-technological-uncertainty\">scientific or technological uncertainty</a>. R&D tax relief is evaluated strictly project by project, not on general company-wide innovation or commercial product development. As established by the High Court in <em>BE Studios Ltd v Smith & Williamson Ltd</em> (2005), a claimant cannot simply designate an entire commercial software product or engineering build as an <a href=\"/gb/glossary/rd-project\">R&D project</a> without proper project documentation, consultation with active workers, and adherence to the statutory guidelines."
+    },
+    {
+      "type": "subheading",
+      "text": "2. An Advance in Science or Technology"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong>paragraph 6</strong> of the DSIT Guidelines, an <a href=\"/gb/glossary/advance-in-science-or-technology\">advance in science or technology</a> means an advance in <strong>overall knowledge or capability in a field of science or technology</strong>, and <em>not</em> a company's own state of knowledge or capability alone. Work that uses science or technology without advancing overall scientific or technological capability as a whole is not an advance. Under <strong>paragraph 20</strong>, \"overall knowledge or capability\" means the knowledge or capability in the field that is publicly available or is readily deducible from publicly available knowledge or capability by a competent professional working in the field."
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong>paragraph 9</strong>, a qualifying project seeks an advance in science or technology where it aims to: (a) extend overall knowledge or capability in a field of science or technology; (b) create a process, material, device, product, or service which incorporates or represents an increase in overall knowledge or capability in a field of science or technology; (c) make an <strong><a href=\"/gb/glossary/appreciable-improvement\">appreciable improvement</a></strong> to an existing process, material, device, product, or service through scientific or technological changes (meaning a genuine technical improvement recognised by a competent professional in the field, rather than a minor, cosmetic, or stylistic change); or (d) use science or technology to duplicate the effect of an existing process, material, device, product, or service in a new or appreciably improved way. Conversely, <a href=\"/gb/glossary/routine-analysis\">routine analysis</a>, copying, or adaptation of an existing product or process is expressly excluded under <strong>paragraph 12</strong>."
+    },
+    {
+      "type": "paragraph",
+      "text": "Crucially, <strong>paragraph 21</strong> confirms that overall knowledge or capability in a field of science or technology can still be advanced (and hence R&D can still be done) in situations where several companies are working independently at the cutting edge in the same field, or where work has already been done by another company but this is not known in general because it is a <strong><a href=\"/gb/glossary/trade-secret\">trade secret</a></strong>, or where it is known that a particular advance has been achieved but the details of <em>how</em> are not readily available. However, commercial novelty does not equate to technological novelty: a product can be first to market while assembling established technology in a routine way, which does not qualify."
+    },
+    {
+      "type": "paragraph",
+      "text": "Regarding the eligible fields of science and technology, work in the <strong><a href=\"/gb/faq/social-sciences-humanities-rd-eligibility\">arts, humanities, and social sciences</a> (including economics)</strong> is excluded from R&D for tax purposes. For example, in <em>M&C Educational Training Services Ltd v HMRC</em> (decided 4 December 2025), the First-tier Tribunal upheld HMRC's denial of an R&D claim for creating an e-learning platform and training materials in metallurgy because the advance claimed was in the field of education rather than in the scientific field of metallurgy. By contrast, for accounting periods beginning on or after <strong>1 April 2023</strong>, the DSIT Guidelines issued on 7 March 2023 (given legal force by <strong>SI 2023/293</strong>) inserted <strong>paragraph 15B</strong>, explicitly confirming that <strong><a href=\"/gb/glossary/pure-mathematics\">pure mathematics</a></strong> is a qualifying field of science for R&D tax purposes. Furthermore, under <strong>paragraph 43</strong> (\"Content delivered through science or technology\"), while information or media content itself is not science or technology, improvements in the scientific or technological means to create, manipulate, and transfer information or other content can constitute scientific or technological advances, and resolving the scientific or technological uncertainty associated with such projects qualifies as R&D."
+    },
+    {
+      "type": "subheading",
+      "text": "3. Scientific or Technological Uncertainty"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong>paragraphs 13 and 14</strong> of the DSIT Guidelines, <a href=\"/gb/glossary/scientific-or-technological-uncertainty\">scientific or technological uncertainty</a> exists when knowledge of whether something is scientifically possible or technologically feasible, or how to achieve it in practice, is <strong>not readily available or deducible by a competent professional working in the field</strong>. Uncertainty that a competent professional could resolve in a routine way or through peer discussion does not qualify. Complicated, slow, or expensive work that is predictable to an expert represents routine complexity rather than technological uncertainty, and commercial uncertainties regarding pricing, budgets, or market demand do not qualify."
+    },
+    {
+      "type": "paragraph",
+      "text": "However, under the <strong><a href=\"/gb/glossary/system-uncertainty\">system uncertainty</a></strong> rule in <strong>paragraph 14</strong>, scientific or technological uncertainty will exist even where a project combines separate components or sub-systems whose individual properties are well understood, provided a competent professional working in the field cannot readily deduce how the separate components or sub-systems should be combined to have the intended function. Moreover, under <strong>paragraph 38</strong>, <a href=\"/gb/faq/claiming-rd-unsuccessful-projects\">projects that fail</a> to achieve their technological objective or are aborted due to insurmountable technical hurdles remain <strong>fully eligible</strong> for R&D tax relief, as unresolved uncertainty and project failure demonstrate genuine technological uncertainty."
+    },
+    {
+      "type": "subheading",
+      "text": "4. The Competent Professional Standard"
+    },
+    {
+      "type": "paragraph",
+      "text": "The objective benchmark of the DSIT Guidelines is the <strong><a href=\"/gb/faq/competent-professional-rd-claim\">competent professional working in the field</a></strong>. In <em>Flame Tree Publishing Ltd v HMRC</em> and <em>Tills Plus Ltd v HMRC</em> (both 2024), the First-tier Tribunal formulated the standard definition of a <a href=\"/gb/glossary/competent-professional\">competent professional</a> as someone who demonstrates appropriate qualifications, practical experience, and up-to-date knowledge of the relevant scientific and technological principles to represent the current state of the art in the specific field. In <em>Grazer Learning Ltd v HMRC</em> (September 2021) and <em>AHK Recruitment Ltd v HMRC</em> (2020), the Tribunal dismissed the taxpayers' appeals because the individuals leading or testifying on the projects were not competent professionals in software engineering, and the companies failed to provide evidence from a competent professional proving how the software was materially different or appreciably improved compared to readily deducible software solutions."
+    },
+    {
+      "type": "subheading",
+      "text": "2.3 Project Boundaries, Direct Activities, and Qualifying Indirect Activities (QIAs)"
+    },
+    {
+      "type": "paragraph",
+      "text": "An R&D project <strong>begins</strong> when work to resolve the identified scientific or technological uncertainty starts and <strong>ends</strong> when that uncertainty is resolved or the attempt is abandoned. Pre-uncertainty activities (such as market research and commercial scoping) and post-resolution activities (such as commercial production, distribution, marketing, user training, routine maintenance, and routine bug fixing) fall outside the R&D project boundary."
+    },
+    {
+      "type": "paragraph",
+      "text": "Within the R&D project boundary, <strong>paragraphs 4, 5, and 31</strong> of the DSIT Guidelines distinguish between two categories of qualifying activities. <strong>Direct R&D activities</strong> are activities that directly contribute to attempting to resolve the scientific or technological uncertainty, such as designing experiments, creating software or materials, building prototypes and test rigs, testing, and analysing experimental results. <strong><a href=\"/gb/glossary/qualifying-indirect-activities\">Qualifying Indirect Activities (QIAs)</a></strong> are defined supporting activities that form part of a project but do not directly resolve the uncertainty themselves. Paragraph 31 sets out an exhaustive list of QIAs, which encompasses project-specific supporting work such as filing experimental results, recruiting a project scientist, project-specific administration and security, feasibility studies to inform the strategic direction of a specific R&D activity, and maintaining R&D equipment (whereas general corporate support departments such as company-wide HR, finance, or marketing do not qualify)."
+    },
+    {
+      "type": "paragraph",
+      "text": "<strong>Critical Statutory Distinction on QIAs:</strong> While staffing costs, software licences, and <a href=\"/gb/legislation/cta-2009-section-1126\">consumable items</a> attributable to Qualifying Indirect Activities within paragraph 31 are eligible for R&D relief, <strong>section 1126ZA of CTA 2009</strong> (inserted by the Finance (No. 2) Act 2023) explicitly <strong>disallows</strong> any expenditure on <strong>data licences</strong> or <strong>cloud computing services</strong> that is attributable to a Qualifying Indirect Activity. Furthermore, the Additional Information Form requires claimants to separately report the exact amount of expenditure attributable to QIAs across each qualifying cost category."
+    },
+    {
+      "type": "heading",
+      "text": "3. Rates, Thresholds, Expenditure Caps, and Redemption Mechanics Across All Schemes"
+    },
+    {
+      "type": "subheading",
+      "text": "3.1 Multi-Year Evolution of UK R&D Tax Relief Rates (2015 to 2026+)"
+    },
+    {
+      "type": "paragraph",
+      "text": "The exact <a href=\"/gb/glossary/rd-relief-rate\">rate of relief</a> and calculation mechanism depend upon two statutory date tests. First, under the <strong>Expenditure Date Test</strong>, rate changes within an existing scheme (such as the 1 April 2023 rate substitutions enacted by the Finance Act 2023) apply strictly by reference to the date on which the qualifying expenditure is <strong>incurred</strong>. An accounting period straddling 1 April 2023 must split costs based on when each cost was incurred: costs incurred before 1 April 2023 attract the 130% SME additional deduction or 13% RDEC, whereas costs incurred on or after 1 April 2023 attract the 86% SME additional deduction or 20% RDEC."
+    },
+    {
+      "type": "paragraph",
+      "text": "Second, under the <strong>Accounting Period Start Date Test</strong>, the switch to the <strong><a href=\"/gb/faq/merged-rd-tax-relief-scheme\">Merged RDEC Scheme</a></strong> (Chapter 1A) and <strong>Enhanced R&D Intensive Support (ERIS)</strong> (Chapter 2) enacted by Schedule 1 to the Finance Act 2024 is determined solely by the <strong>start date of the accounting period</strong>. The reformed schemes apply to accounting periods <strong>beginning on or after 1 April 2024</strong>. Consequently, a 12-month accounting period beginning before 1 April 2024 (for instance, on 1 March 2024) remains entirely under the <a href=\"/gb/faq/sme-vs-rdec-scheme\">legacy SME or legacy RDEC schemes</a> without splitting, whereas an accounting period beginning on or after 1 April 2024 falls wholly under the Merged RDEC or ERIS regime. (Commencement is governed by accounting periods beginning on or after 1 April 2024, not by splitting accounting periods that straddle that date, with transitional rules applying where contracting parties fall on opposite sides of commencement.)"
+    },
+    {
+      "type": "paragraph",
+      "text": "The table below sets out the statutory rates, Corporation Tax rates, and effective net cash/tax benefits per £1 of qualifying R&D expenditure from 1 April 2015 through the 2026 tax year."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Period / Statutory Regime",
+        "Scheme & Target Claimant Profile",
+        "Headline Statutory Rate / Mechanism",
+        "Applicable Corporation Tax (CT) Rate",
+        "Effective Net Benefit (% of Qualifying R&D Spend)"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "<strong>1 Apr 2015 – 31 Dec 2017</strong> <em>(Expenditure basis)</em>",
+            "<strong><a href=\"/gb/glossary/sme-rd-relief-scheme\">Legacy SME Scheme</a></strong> (Profit-making)",
+            "130% additional deduction (230% total deduction)",
+            "20% (to 31 Mar 2017) / 19% (from 1 Apr 2017)",
+            "<strong>26.00%</strong> (at 20% CT) / <strong>24.70%</strong> (at 19% CT)"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>1 Apr 2015 – 31 Dec 2017</strong> <em>(Expenditure basis)</em>",
+            "<strong>Legacy SME Scheme</strong> (Loss-making)",
+            "130% additional deduction + 14.5% payable credit on up to 230% loss",
+            "N/A (Tax-free credit)",
+            "<strong>33.35%</strong> (230% × 14.5%)"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>1 Apr 2015 – 31 Dec 2017</strong> <em>(Expenditure basis)</em>",
+            "<strong>Legacy RDEC</strong> (Large companies & subsidised/subcontracted SMEs)",
+            "11% taxable <a href=\"/gb/glossary/above-the-line-credit\">above-the-line credit</a>",
+            "20% (to 31 Mar 2017) / 19% (from 1 Apr 2017)",
+            "<strong>8.80%</strong> (at 20% CT) / <strong>8.91%</strong> (at 19% CT)"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>1 Jan 2018 – 31 Mar 2020</strong> <em>(Expenditure basis)</em>",
+            "<strong>Legacy SME Scheme</strong> (Profit-making & Loss-making)",
+            "130% additional deduction / 14.5% payable credit",
+            "19% single CT rate",
+            "<strong>24.70%</strong> (Profit-making) / <strong>33.35%</strong> (Loss-making)"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>1 Jan 2018 – 31 Mar 2020</strong> <em>(Expenditure basis)</em>",
+            "<strong>Legacy RDEC</strong> (Large companies & qualifying SMEs)",
+            "12% taxable above-the-line credit",
+            "19% single CT rate",
+            "<strong>9.72%</strong> (12% × (1 − 0.19))"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>1 Apr 2020 – 31 Mar 2023</strong> <em>(Expenditure basis)</em>",
+            "<strong>Legacy SME Scheme</strong> (Profit-making & Loss-making)",
+            "130% additional deduction / 14.5% payable credit",
+            "19% single CT rate",
+            "<strong>24.70%</strong> (Profit-making) / <strong>33.35%</strong> (Loss-making)"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>1 Apr 2020 – 31 Mar 2023</strong> <em>(Expenditure basis)</em>",
+            "<strong>Legacy RDEC</strong> (Large companies & qualifying SMEs)",
+            "13% taxable above-the-line credit",
+            "19% single CT rate",
+            "<strong>10.53%</strong> (13% × (1 − 0.19))"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>From 1 Apr 2023</strong> <em>(In accounting periods starting before 1 Apr 2024)</em>",
+            "<strong>Legacy SME Scheme</strong> (Profit-making)",
+            "86% additional deduction (186% total deduction)",
+            "25% Main / 19% Small / 26.5% Marginal",
+            "<strong>21.50%</strong> (at 25% CT) / <strong>16.34%</strong> (at 19% CT) / <strong>22.79%</strong> (at 26.5% Marginal)"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>From 1 Apr 2023</strong> <em>(In accounting periods starting before 1 Apr 2024)</em>",
+            "<strong>Legacy SME Scheme</strong> (Loss-making, Non-Intensive &lt;40%)",
+            "86% additional deduction + 10% payable credit on up to 186% loss",
+            "N/A (Tax-free credit)",
+            "<strong>18.60%</strong> (186% × 10%)"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>From 1 Apr 2023</strong> <em>(In accounting periods starting before 1 Apr 2024)</em>",
+            "<strong>Legacy SME Scheme</strong> (Loss-making, R&D-Intensive &gt;=40% spend)",
+            "86% additional deduction + 14.5% payable credit on up to 186% loss",
+            "N/A (Tax-free credit)",
+            "<strong>26.97%</strong> (186% × 14.5%)"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>From 1 Apr 2023</strong> <em>(In accounting periods starting before 1 Apr 2024)</em>",
+            "<strong>Legacy RDEC</strong> (Large companies & qualifying SMEs)",
+            "20% taxable above-the-line credit",
+            "25% Main / 19% Small / 26.5% Marginal",
+            "<strong>15.00%</strong> (at 25% CT) / <strong>16.20%</strong> (at 19% CT) / <strong>14.70%</strong> (at 26.5% Marginal)"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Accounting Periods Starting on/after 1 Apr 2024</strong>",
+            "<strong>Merged RDEC Scheme</strong> (All companies: Profit-making at Main Rate)",
+            "20% taxable above-the-line credit",
+            "25% Main Rate (Augmented profits &gt;£250,000)",
+            "<strong>15.00%</strong> (20% × (1 − 0.25))"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Accounting Periods Starting on/after 1 Apr 2024</strong>",
+            "<strong>Merged RDEC Scheme</strong> (All companies: Marginal Relief Band)",
+            "20% taxable above-the-line credit",
+            "26.5% Effective Marginal Rate (£50k–£250k profits)",
+            "<strong>14.70%</strong> (20% × (1 − 0.265))"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Accounting Periods Starting on/after 1 Apr 2024</strong>",
+            "<strong>Merged RDEC Scheme</strong> (Small Profits Rate &lt;=£50k OR Loss-making)",
+            "20% taxable above-the-line credit (19% notional tax at Step 2)",
+            "19% Small Profits Rate / 19% Step 2 Notional Tax",
+            "<strong>16.20%</strong> (20% × (1 − 0.19)) <em>(plus 3.8% tax credit carried forward for loss-makers)</em>"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Accounting Periods Starting on/after 1 Apr 2024</strong>",
+            "<strong>Merged RDEC Scheme</strong> (Ring-Fence Oil & Gas Trades)",
+            "49% taxable above-the-line credit",
+            "Ring-Fence CT & Notional Tax Rules",
+            "<strong>49% Gross Credit</strong> (Net of ring-fence tax)"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Accounting Periods Starting on/after 1 Apr 2024</strong>",
+            "<strong><a href=\"/gb/glossary/enhanced-rd-intensive-support-eris\">Enhanced R&D Intensive Support (ERIS)</a></strong> (Loss-making SMEs with &gt;=30% intensity)",
+            "86% additional deduction (186% total) + 14.5% tax-free payable credit",
+            "N/A (<a href=\"/gb/faq/is-rd-tax-credit-payment-taxable\">Payable credit is not subject to tax</a>)",
+            "<strong>Up to 26.97%</strong> (186% × 14.5%)"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "3.2 The Merged RDEC Scheme: Entitlement and the 7-Step Statutory Redemption Cascade"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong><a href=\"/gb/legislation/cta-2009-section-1042b\">section 1042B</a> of CTA 2009</strong> (inserted by Schedule 1 to FA 2024), a company is entitled to an R&D expenditure credit for an accounting period if it meets three cumulative conditions:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Condition A:</strong> The company carries on a trade in the accounting period. (A <a href=\"/gb/faq/pre-revenue-startup-cash-rd-credit\">pre-revenue start-up</a> developing a product years away from commercial launch that has not yet commenced carrying on a trade can fail Condition A, whereas ERIS includes a specific election for pre-trading SMEs to claim a deemed trading loss.)",
+        "<strong>Condition B:</strong> The company incurs qualifying Chapter 1A expenditure during the period that is allowable as a deduction in calculating for Corporation Tax purposes the profits of the trade (whether on in-house R&D, on contracted-out R&D, or on R&D undertaken as contractor for an irrelievable client).",
+        "<strong>Condition C:</strong> The company is not an \"ineligible company\" as defined in <strong><a href=\"/gb/legislation/cta-2009-section-1142\">section 1142</a> of CTA 2009</strong>."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong><a href=\"/gb/legislation/cta-2009-section-1042g\">section 1042G</a> of CTA 2009</strong>, the gross R&D expenditure credit is <strong>20%</strong> of the qualifying Chapter 1A expenditure (or <strong>49%</strong> in the case of a ring-fence oil and gas trade). Under <strong><a href=\"/gb/legislation/cta-2009-section-1042h\">section 1042H</a> of CTA 2009</strong>, if a company claims the credit, it <strong>must bring the full gross amount of the credit into account as a taxable receipt</strong> in calculating the trading profits or losses of the trade for Corporation Tax purposes (\"above the line\"). (Special rules in <strong><a href=\"/gb/legislation/cta-2009-section-1042o\">section 1042O</a></strong> govern how the expenditure credit operates for basic life assurance and general annuity business carried on by an insurance company charged to tax in accordance with the I−E rules.)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Once brought into account as a taxable receipt, the gross credit is redeemed strictly in accordance with the <strong>7-Step Statutory Cascade set out in <a href=\"/gb/legislation/cta-2009-section-1042i\">section 1042I</a> of CTA 2009</strong> (following any priority discharge of current Corporation Tax using brought-forward Step 2 notional tax deductions or group-surrendered amounts):"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>Step 1 — Discharge Current Period Corporation Tax Liability:</strong> The gross expenditure credit is first applied in discharging any liability of the company to pay Corporation Tax for the accounting period in question.",
+        "<strong>Step 2 — Notional Tax Deduction:</strong> If any credit remains after Step 1 (which occurs when the company is loss-making or when its gross RDEC exceeds its current-period Corporation Tax liability), a notional tax deduction is applied to restrict the payable element so that loss-making claimants receive a cash benefit net of notional tax. Under <strong><a href=\"/gb/legislation/cta-2009-section-1042k\">section 1042K</a></strong>, the applicable notional tax rate is the <strong>main rate (25%)</strong> <em>only</em> if the company has profits for the accounting period that are chargeable to Corporation Tax at the main rate <em>and would be so even if they did not include the RDEC receipt</em>. <strong>In any other case</strong>—meaning for all <strong>loss-making companies</strong> as well as profitable companies whose underlying profits (excluding the RDEC receipt) fall within the small profits rate—the notional tax rate applied at Step 2 is the <strong>standard small profits rate of 19%</strong> (with special rules applying if the trade is a ring-fence trade). Consequently, a loss-making company claiming under the Merged RDEC retains <strong>81%</strong> of the 20% credit (<strong>16.2% of qualifying R&D expenditure</strong>) proceeding to Step 3, while the <strong>19% notional tax deducted</strong> (<strong>3.8% of qualifying R&D expenditure</strong>) is not lost: under <strong><a href=\"/gb/legislation/cta-2009-section-1042l\">section 1042L</a></strong>, the company may either surrender the whole or part of that deducted amount to another group company or carry it forward indefinitely to discharge its own Corporation Tax liability for any subsequent accounting period.",
+        "<strong>Step 3 — PAYE and NIC Liability Cap:</strong> If the amount remaining after Step 2 exceeds the cap calculated by reference to the company's PAYE and Class 1 NIC liabilities for the accounting period (£20,000 plus 300% of relevant PAYE and NIC liabilities, unless an exemption applies), the excess is deducted. Under <strong><a href=\"/gb/legislation/cta-2009-section-1042j\">section 1042J</a></strong>, any amount deducted at Step 3 is carried forward and added to the amount of R&D expenditure credit to which the company is entitled for its <strong>next accounting period</strong> (including where that amount would otherwise be nil).",
+        "<strong>Step 4 — Discharge Corporation Tax for Any Other Accounting Period:</strong> Any amount remaining after Step 3 is applied in discharging any outstanding Corporation Tax liability of the company for any other accounting period.",
+        "<strong>Step 5 — Optional Group Surrender:</strong> If the company is a member of a group, it may surrender the whole or part of any amount remaining after Step 4 to any other member of the group to discharge that group member's Corporation Tax liability for an \"overlapping AP\" (calculated via the overlapping proportion method in <strong><a href=\"/gb/legislation/cta-2009-section-1042n\">section 1042N</a></strong>). Any surrendered amount remaining unabsorbed across the overlapping accounting periods is treated as if it had not been surrendered, and a group surrender is not taken into account in determining group members' profits or losses or regarded as a distribution.",
+        "<strong>Step 6 — Discharge Any Other HMRC Liabilities:</strong> Any amount remaining after Step 5 is applied in discharging any other liability of the company to pay a sum to the Commissioners for His Majesty's Revenue and Customs under or by virtue of an enactment or under a contract settlement agreement (such as PAYE, NIC, or VAT debts).",
+        "<strong>Step 7 — Net Cash Payment to the Claimant:</strong> Any balance remaining after Step 6 is (subject to the going concern and payment conditions) paid to the company by an officer of Revenue and Customs."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "3.3 SME Statutory Definition and Transition Grace Periods"
+    },
+    {
+      "type": "paragraph",
+      "text": "While company size does not affect eligibility or rates under the Merged RDEC scheme, qualifying as a <strong>Small or Medium-sized Enterprise (SME)</strong> remains a mandatory prerequisite for claiming <strong>Enhanced R&D Intensive Support (ERIS)</strong> under <a href=\"/gb/legislation/cta-2009-part-13-chapter-2\">Part 13, Chapter 2</a> (as well as for ticking Box 650 on the CT600 and accessing HMRC's Advance Assurance service)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong>section 1119 and <a href=\"/gb/legislation/cta-2009-section-1120\">section 1120</a> of CTA 2009</strong>, an SME is defined by reference to standard EU SME definitions subject to the statutory qualifications in <strong>section 1120</strong>. Under <strong>Qualification 1 in section 1120</strong> (referred to in <strong><a href=\"/gb/legislation/cta-2009-section-1121\">section 1121</a></strong> as a <strong>\"larger SME\"</strong>), the standard employee and financial ceilings are set at <strong>fewer than 500 persons</strong>, combined with either an <strong>annual turnover not exceeding €100 million</strong> OR an <strong>annual balance sheet total not exceeding €86 million</strong>. (A \"large company\" is defined in <strong><a href=\"/gb/legislation/cta-2009-section-1122\">section 1122</a></strong> as any company that is not an SME, and an insurance company is treated as a large company for the purposes of Chapter 2.)"
+    },
+    {
+      "type": "paragraph",
+      "text": "When testing these thresholds, the claimant must aggregate its own figures with those of any related <strong><a href=\"/gb/glossary/partner-enterprise\">partner enterprises</a></strong> or <strong>linked enterprises</strong> (for instance, where one enterprise holds a majority of shareholders' or members' voting rights in another enterprise, or over 25% of share capital or voting rights). However, under the venture capital qualification to <a href=\"/gb/legislation/cta-2009-section-1119\">section 1119</a>, an enterprise can still qualify as an autonomous SME even when over 25% of its shares are held by a large corporate entity, provided that shareholding is held by a <strong>venture capital company</strong>. In both <em>Pyreos Ltd v HMRC</em> (December 2014) and <em>DNAE Group Holdings Ltd v HMRC</em> (July 2021), the First-tier Tribunal ruled in favour of the taxpayers, holding that because the large corporate shareholdings (&gt;25%) were held by venture capital companies, the claimants met the definition of an autonomous SME."
+    },
+    {
+      "type": "paragraph",
+      "text": "To prevent cliff-edge loss of SME status during corporate growth or acquisitions among SMEs, <strong>Schedule 1 to the Finance (No. 2) Act 2023</strong> inserted two relieving sections for accounting periods beginning on or after <strong>1 April 2023</strong>:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Section 1120A (Enterprise treated as an SME where related enterprise becomes large):</strong> Where an enterprise (E) and a related partner or <a href=\"/gb/glossary/linked-enterprise\">linked enterprise</a> (F) are both SMEs, and at the end of the accounting period E is not an SME <em>by reason only</em> that F has, during the accounting period, exceeded the employee limit (&lt;500) or either of the financial limits (€100m turnover / €86m balance sheet), <strong>both E and F are treated as if they were SMEs for the accounting period</strong>.",
+        "<strong>Section 1120B (Enterprise treated as an SME where acquired by an SME):</strong> Where at the start of the accounting period an enterprise (E) was not an SME <em>by reason only</em> that a partner enterprise or linked enterprise to which E was related exceeded the employee limit or either of the financial limits, and during the accounting period <strong>control of E</strong> is acquired by a company that, at the time of the acquisition, was an SME, <strong>E is treated as if it were an SME for the accounting period</strong>."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "3.4 Enhanced R&D Intensive Support (ERIS) and the 30% Intensity Condition"
+    },
+    {
+      "type": "paragraph",
+      "text": "For accounting periods beginning on or after <strong>1 April 2024</strong>, a company may claim under <strong>Part 13, Chapter 2 of CTA 2009 (ERIS)</strong> (or elect instead to claim under the Merged RDEC, though claiming under both chapters in respect of the same expenditure is prohibited) if it meets the statutory conditions for trading companies or, for <a href=\"/gb/faq/pre-trading-company-rd-tax-relief\">pre-trading companies</a> electing for a deemed trading loss, the equivalent pre-trading conditions:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>SME Status:</strong> The company is a <a href=\"/gb/glossary/small-or-medium-sized-enterprise-sme\">small or medium-sized enterprise</a> in the accounting period.",
+        "<strong>R&D Intensity Condition:</strong> The company either (a) meets the <strong><a href=\"/gb/glossary/rd-intensive-condition\">30% R&D intensity condition</a></strong> in the period, or (b) satisfies the <strong>one-year grace period</strong>.",
+        "<strong>Trading Loss Requirement:</strong> The company makes a <strong><a href=\"/gb/glossary/trading-loss\">trading loss</a></strong> for tax purposes in the period <em>before</em> the additional 86% deduction is made (or, if pre-trading, elects for a deemed trading loss). <a href=\"/gb/glossary/profitable-company\">Profit-making SMEs</a> cannot claim ERIS and must claim under the Merged RDEC scheme instead.",
+        "<strong>Not an Ineligible Company:</strong> The company is not an ineligible company."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "Mechanics of the 30% R&D Intensity Calculation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong><a href=\"/gb/legislation/cta-2009-section-1045za\">section 1045ZA</a> of CTA 2009</strong> (inserted by Schedule 1 to FA 2024), a company meets the R&D intensity condition in an accounting period if its <strong>relevant R&D expenditure</strong> is at least <strong>30%</strong> of its <strong>total relevant expenditure</strong> for the period, aggregating the expenditure of any connected companies worldwide. (For expenditure incurred on or after 1 April 2023 in accounting periods beginning before 1 April 2024, Schedule 1 to FA 2024 set the transitional intensity threshold at <strong>40%</strong> rather than 30%.)"
+    },
+    {
+      "type": "paragraph",
+      "text": "The statutory components of the intensity ratio are strictly defined:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Numerator (Relevant R&D Expenditure):</strong> Costs on which R&D relief could be claimed under Part 13 for the period (whether under Chapter 2 or Chapter 1A), regardless of whether a claim is actually made.",
+        "<strong>Denominator (<a href=\"/gb/glossary/total-expenditure-intensity-test\">Total Relevant Expenditure</a>):</strong>",
+        "<strong>Included:</strong> (1) Costs brought into account under GAAP in calculating trade profits (feeding into profit/loss before tax in the profit and loss statement); (2) pre-trading costs eligible for relief under the <a href=\"/gb/legislation/cta-2009-section-1045\">section 1045</a> CTA 2009 SME scheme; and (3) capitalised R&D revenue amounts deducted in the tax computation under <strong>section 1308 of CTA 2009</strong>.",
+        "<strong>Excluded:</strong> (1) Any amount of <strong>amortisation</strong> added back in the tax computation under <strong>section 1308 of CTA 2009</strong>; and (2) any expenditure that consists of a <strong>payment, or other transfer of value, to another connected company</strong>.",
+        "<strong>Worldwide Connected Companies Aggregation:</strong> A company is treated as connected with another company if it is connected with that company on <strong>any day</strong> within the accounting period. The claimant must aggregate the relevant R&D expenditure and total relevant expenditure of all overlapping periods of account of connected persons worldwide. Where accounting periods mismatch or a connected company is overseas (having no accounting period for UK tax purposes), a reasonable method must be used to allocate costs to the claimant's accounting period (such as a time/day basis or when costs were incurred), and that method must be applied consistently and explained."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "The One-Year Grace Period"
+    },
+    {
+      "type": "paragraph",
+      "text": "To prevent an R&D-intensive SME from losing ERIS eligibility due to a one-year fluctuation in expenditure, the legislation provides a statutory <strong>one-year grace period</strong>. A company that falls below 30% intensity in the current period still satisfies the intensity condition if <strong>both</strong> of the following apply: (1) it met the R&D intensity condition in its <strong>most recent prior accounting period of 12 months' duration</strong>; and (2) it obtained relief (made a valid claim to SME relief or ERIS) under Chapter 2 for that prior 12-month period on expenditure incurred on or after <strong>1 April 2023</strong>."
+    },
+    {
+      "type": "subheading",
+      "text": "Calculation of the ERIS Additional Deduction and Payable Tax Credit"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under ERIS, the relief is computed in four sequential steps:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>Qualifying Chapter 2 Expenditure:</strong> Sum all eligible R&D costs on in-house R&D, contracted-out R&D, and work for irrelievable clients.",
+        "<strong>Additional Deduction:</strong> Multiply qualifying expenditure by <strong>86%</strong> to determine the additional R&D relief deduction under <a href=\"/gb/legislation/cta-2009-section-1044\">section 1044</a>. Combined with the 100% standard deduction in the accounts or under section 1308, the <strong><a href=\"/gb/glossary/enhanced-expenditure\">enhanced expenditure</a> amount</strong> is <strong>186%</strong> of qualifying expenditure.",
+        "<strong>Chapter 2 Surrenderable Loss:</strong> Under <a href=\"/gb/legislation/cta-2009-section-1055\">section 1055</a>, the company may choose to give up (surrender) in return for a payable tax credit whichever of the following is <strong>lower</strong>: (a) the <strong>186% enhanced expenditure amount</strong>; or (b) the <strong>total unrelieved trading loss</strong> after taking the 86% additional R&D relief deduction.",
+        "<strong>Payable R&D Tax Credit:</strong> Under <a href=\"/gb/legislation/cta-2009-section-1058\">section 1058</a>, the tax-free payable credit is <strong>14.5%</strong> of the surrendered loss, subject to the PAYE and NIC cap. Where the company can surrender the full 186% enhanced expenditure amount, the maximum payable cash credit is 186% × 14.5% = <strong>26.97% of qualifying R&D expenditure</strong>."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "3.5 The PAYE and NIC Cap and the Section 1112E IP Exemption"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong>Chapter 8 of Part 13 of CTA 2009</strong>, a unified <a href=\"/gb/glossary/paye-and-nic-cap\">PAYE and National Insurance cap</a> applies to both the <strong>Merged RDEC Scheme</strong> (at Step 3 of the redemption cascade) and <strong>ERIS</strong>."
+    },
+    {
+      "type": "subheading",
+      "text": "1. Statutory Formula and Short-Period Apportionment"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong>section 1112B</strong>, the amount of the cap for an accounting period of 12 months is the sum of <strong>£20,000</strong> plus <strong>300%</strong> (three times, \"the multiplier\") of the company's relevant PAYE and NIC liabilities for payment periods ending in the accounting period. If the accounting period is less than 12 months, the £20,000 base amount must be <strong>proportionately reduced</strong>. If a company claims relief under both Chapter 1A (Merged RDEC) and Chapter 2 (ERIS) for the same accounting period, the cap amount for the Merged RDEC is reduced by the amount of any R&D tax credit obtained by the company under Chapter 2. HM Treasury may by regulations replace the £20,000 base amount or the multiplier of 3."
+    },
+    {
+      "type": "subheading",
+      "text": "2. Calculation of Relevant PAYE and NIC Liabilities"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong>sections 1112C and 1112D</strong>, a company's <a href=\"/gb/glossary/relevant-paye-and-nic-liabilities\">relevant PAYE and NIC liabilities</a> for a payment period are determined in three steps:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>Step 1 (Company's Own Liabilities):</strong> Take the total amount of the company's PAYE and Class 1 NIC liabilities for the payment period across its payroll.",
+        "<strong>Step 2 (Addition of Connected-Party PAYE/NIC):</strong> Where the claimant (\"company A\") and a <a href=\"/gb/glossary/connected-company\">connected company</a> (\"company B\") are involved, add: (a) where company A incurs expenditure on externally provided workers and company B incurs staffing costs in providing those workers, an amount calculated per worker using the formula X × (Y / Z) (where X is company B's staffing expenditure on the worker forming part of B's total PAYE and NIC liabilities, Y is company A's expenditure on the EPW taken into account in calculating A's qualifying expenditure, and Z is the total amount of company A's qualifying expenditure on the EPW); and (b) where company A incurs qualifying contractor expenditure and company B incurs staffing costs in undertaking that contracted-out R&D on behalf of company A, the portion of those staffing costs forming part of company B's total PAYE and NIC liabilities.",
+        "<strong>Step 3 (Deduction to Prevent Double Counting):</strong> Deduct any amount attributed to the company under Step 2 where it acts as the connected supplier/contractor (\"company B\"), preventing two connected companies from counting the same PAYE and NIC liabilities twice."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "3. Treatment of Excess Credit Over the Cap and the Section 1112E IP Exemption"
+    },
+    {
+      "type": "paragraph",
+      "text": "If a company's credit exceeds the PAYE cap under the <strong>Merged RDEC Scheme</strong>, the excess deducted at Step 3 is <strong>carried forward</strong> under <strong>section 1042J</strong> and added to the R&D expenditure credit for the next accounting period. Under <strong>ERIS</strong>, the payable credit claimed cannot exceed the PAYE cap, leaving any un-surrendered trading loss available to be carried forward as a normal trading loss."
+    },
+    {
+      "type": "paragraph",
+      "text": "However, under <strong>section 1112E of CTA 2009</strong>, there is <strong>no PAYE and NIC cap at all</strong> for an accounting period if the company satisfies <strong>both</strong> statutory exemption conditions:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Condition 1 — Active Creation or Management of <a href=\"/gb/glossary/intellectual-property-ip\">Intellectual Property</a> by Employees:</strong> The company's employees are <strong>wholly or mainly</strong> engaged in (a) taking, or preparing to take, steps in order that relevant intellectual property will be created by it, (b) creating relevant intellectual property, or (c) performing a significant amount of management activity in relation to relevant intellectual property it holds.",
+        "<strong>Condition 2 — The 15% Connected-Party Outsourcing Ceiling:</strong> The company's qualifying expenditure on externally provided workers provided by <strong>connected persons</strong> and on R&D contracted out to <strong>connected persons</strong> is <strong>not more than 15%</strong> of its total qualifying R&D expenditure for the period."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "3.6 Worked Numerical Proof and Multi-Scenario Comparison"
+    },
+    {
+      "type": "paragraph",
+      "text": "To illustrate the exact arithmetic of the post-1 April 2024 regimes, consider a UK company that incurs <strong>£1,000,000 of qualifying R&D expenditure</strong> during a 12-month accounting period beginning on 1 January 2025, with relevant PAYE and Class 1 NIC liabilities of £150,000 (giving a PAYE cap of £20,000 + (3 × £150,000) = £470,000, which exceeds the credit in all four scenarios below):"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Calculation Step",
+        "Scenario 1: Merged RDEC — Large / Profitable Company (25% Main CT Rate)",
+        "Scenario 2: Merged RDEC — Small Profits Company (19% Small Profits Rate)",
+        "Scenario 3: Merged RDEC — Loss-Making Non-Intensive Company",
+        "Scenario 4: ERIS — Loss-Making R&D-Intensive SME (>=30% Intensity)"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "<strong>1. Pre-R&D Trading Profit / (Loss)</strong> <em>(after baseline 100% R&D deduction)</em>",
+            "£2,000,000",
+            "£0 <em>(or up to £50,000 pre-RDEC profit)</em>",
+            "(£1,500,000)",
+            "(£1,500,000)"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>2. Qualifying R&D Expenditure</strong>",
+            "£1,000,000",
+            "£1,000,000",
+            "£1,000,000",
+            "£1,000,000"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>3. Gross RDEC (20%) / ERIS Additional Deduction (86%)</strong>",
+            "£200,000 <em>(Gross RDEC)</em>",
+            "£200,000 <em>(Gross RDEC)</em>",
+            "£200,000 <em>(Gross RDEC)</em>",
+            "£860,000 <em>(Additional deduction)</em>"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>4. Taxable Receipt Added / Adjusted Profit or (Loss)</strong>",
+            "£2,200,000 <em>(£2,000k + £200k RDEC)</em>",
+            "£200,000 <em>(Taxable receipt)</em>",
+            "(£1,300,000) <em>(£1,500k loss reduced by £200k RDEC receipt)</em>",
+            "(£2,360,000) <em>(£1,500k loss increased by £860k additional deduction)</em>"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>5. Corporation Tax Liability Before Credit</strong>",
+            "£550,000 <em>(£2,200k × 25% vs £500k without RDEC)</em>",
+            "£0 <em>(Assuming £200k receipt offset by brought-forward losses or evaluated at Step 2)</em>",
+            "£0",
+            "£0"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>6. Step 1: Discharge Current CT</strong>",
+            "(£200,000) <em>(Discharges CT down to £350,000)</em>",
+            "£0 <em>(Or discharges 19% small profits CT leaving £162,000 net)</em>",
+            "£0",
+            "N/A <em>(ERIS uses <a href=\"/gb/legislation/cta-2009-section-1054\">loss surrender</a>)</em>"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>7. Step 2: Notional Tax Deduction / ERIS Loss Surrendered</strong>",
+            "N/A <em>(Full £200k absorbed at Step 1)</em>",
+            "<strong>19% Small Profits Rate</strong> applies: (£38,000 notional tax)",
+            "<strong>19% Small Profits Rate</strong> applies: £200,000 × 19% = <strong>(£38,000)</strong> deducted & carried forward",
+            "Surrender lower of 186% spend (£1,860,000) or unrelieved loss (£2,360,000) = <strong>£1,860,000</strong>"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>8. Net Cash Credit / Net CT Reduction in Current Period</strong>",
+            "<strong>£150,000</strong> <em>(CT reduced from £500,000 to £350,000)</em>",
+            "<strong>£162,000</strong> <em>(Net benefit after 19% tax on £200,000 RDEC)</em>",
+            "<strong>£162,000</strong> <em>(Payable cash at Step 7)</em>",
+            "<strong>£269,700</strong> <em>(£1,860,000 × 14.5% tax-free cash credit)</em>"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>9. Carried-Forward Tax Attributes After Claim</strong>",
+            "£0 trading loss; £0 carried-forward credit",
+            "£38,000 Step 2 notional tax credit (if Step 2 applied)",
+            "<strong>(£1,300,000) trading loss</strong> + <strong>£38,000 Step 2 notional tax credit</strong>",
+            "<strong>(£500,000) remaining trading loss</strong> <em>(£2,360,000 minus £1,860,000 surrendered)</em>"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>10. Effective Immediate Net Benefit Rate (% of Spend)</strong>",
+            "<strong>15.00%</strong>",
+            "<strong>16.20%</strong>",
+            "<strong>16.20%</strong> <em>(plus 3.80% deferred tax credit)</em>",
+            "<strong>26.97%</strong>"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "4. Qualifying Expenditure (QRE) Categories, Apportionment, and Statutory Exclusions"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under both the <strong>Merged RDEC Scheme</strong> and <strong>ERIS</strong>, qualifying expenditure is strictly confined to <strong>six statutory categories of revenue expenditure</strong> set out in <strong><a href=\"/gb/legislation/cta-2009-part-13-chapter-9\">Part 13, Chapter 9</a> of CTA 2009</strong>. Every category is subject to two overarching statutory conditions. First, the expenditure must be <strong><a href=\"/gb/faq/revenue-vs-capital-expenditure-rd\">allowable as a revenue deduction</a></strong> in calculating trading profits for Corporation Tax purposes (or pre-trading under section 1045). Where revenue R&D expenditure is capitalised as an intangible asset in company accounts, a deduction permitted by <strong>section 1308 of CTA 2009</strong> qualifies as an allowable revenue deduction in the accounting period in which it is incurred (while subsequent <a href=\"/gb/glossary/amortisation\">amortisation</a> added back under section 1308 is excluded). Second, under <strong>section 1139A of CTA 2009</strong> (inserted by the Finance (No. 2) Act 2023), every category of expenditure is subject to a universal <strong>payment condition</strong>: references in Part 13 to expenditure incurred on payments are references strictly to <strong>payments actually made before the making of the claim</strong> under Part 13 in relation to that expenditure. Anything unpaid when the claim is made cannot be included."
+    },
+    {
+      "type": "subheading",
+      "text": "4.1 Staffing Costs"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong><a href=\"/gb/legislation/cta-2009-section-1123\">section 1123</a> of CTA 2009</strong>, staffing costs cover only directors and employees of the claimant company who are directly and actively engaged in relevant R&D. As confirmed by the High Court in <em>Gripple Ltd v HMRC</em> (2010), group recharges for personnel employed by another group company cannot be claimed as the claimant's own staffing costs (though they may qualify under the Externally Provided Worker rules if those statutory conditions are met)."
+    },
+    {
+      "type": "paragraph",
+      "text": "The exhaustive statutory measure of staffing costs under section 1123 comprises four elements:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>Salaries, Wages, Bonuses, and Other Money Emoluments:</strong> Paid by the company, <em>excluding</em> benefits in kind (such as company cars, accommodation, or vouchers), redundancy payments (following <em>Nichols v Gibson</em>), payments in lieu of notice, and garden leave. <a href=\"/gb/faq/director-dividends-rd-tax-relief\">Dividends paid to founder-directors</a> are distributions rather than employment emoluments and do not qualify.",
+        "<strong><a href=\"/gb/faq/national-insurance-pension-contributions-rd\">Secondary Class 1 National Insurance Contributions</a>:</strong> Paid by the company.",
+        "<strong>Employer Pension Fund Contributions:</strong> Paid by the company to a pension scheme.",
+        "<strong>Reimbursed Employee Expenses:</strong> Cash reimbursements of expenses paid by an employee qualify as staffing costs <em>only</em> where <strong>both</strong> of HMRC's conditions are satisfied: (a) the expense constitutes an expense to the company of employing staff, and (b) the expense is an expense the employee initially pays in order to fulfil the requirements of their employment. In an HMRC guidance example, if an employee (\"Jane\") travels to another location to hold a meeting to discuss emerging R&D findings and pays a £10 train fare plus £100 for the hire of a meeting room, which her employer refunds (£110 total), the <strong>£10 train fare refund qualifies</strong> as an allowable staffing cost because it was personal to her performance of the duties of her job, whereas the <strong>£100 meeting room hire refund is disallowed</strong> because the cost to the company of hiring a room is not a cost of employing staff."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong><a href=\"/gb/legislation/cta-2009-section-1124\">section 1124</a> of CTA 2009</strong>, if an employee spends only part of their time on R&D (including project-specific Qualifying Indirect Activities under paragraph 31 of the DSIT Guidelines, such as filing experimental results or recruiting a project scientist), only that proportion qualifies on a recorded, explainable basis. Furthermore, <a href=\"/gb/glossary/staff-costs\">staff costs</a> unpaid more than <strong>nine months</strong> after the balance sheet date can only be deducted in the accounting period in which they are actually paid."
+    },
+    {
+      "type": "subheading",
+      "text": "4.2 Software, Data Licences, and Cloud Computing Services"
+    },
+    {
+      "type": "paragraph",
+      "text": "Following amendments enacted by the <strong>Finance (No. 2) Act 2023</strong> (effective for accounting periods beginning on or after <strong>1 April 2023</strong>), <strong><a href=\"/gb/legislation/cta-2009-section-1125\">section 1125</a> of CTA 2009</strong> covers amounts paid by the company in respect of three digital categories:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong><a href=\"/gb/faq/eligible-software-costs-rd-relief\">Computer Software</a>:</strong> Licence fees qualify to the extent the software is used in R&D, including Qualifying Indirect Activities, apportioned on a pragmatic, recorded basis (such as by number of R&D vs. non-R&D users).",
+        "<strong><a href=\"/gb/glossary/data-licensing-costs\">Data Licences</a>:</strong> Defined as a <strong>licence to access and use a collection of digital data</strong>.",
+        "<strong><a href=\"/gb/glossary/cloud-computing-services\">Cloud Computing Services</a>:</strong> Defined as including the <strong>provision of access to, and maintenance of, remote (a) data storage and hardware facilities, and (b) operating systems and software platforms</strong> (such as compute for machine learning model training and hosted development environments)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "To prevent commercial datasets or routine corporate cloud hosting from being claimed, <strong>section 1126ZA of CTA 2009</strong> imposes <strong>three strict statutory exclusions</strong> on data licences and cloud computing services:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>No Right to Sell Data:</strong> Expenditure does not qualify if, in connection with the grant of the licence or provision of the service, the company obtains a <strong>right to sell data</strong> in respect of which the licence is granted or service is provided.",
+        "<strong>No Right to Publish or Share Data with Third Parties:</strong> Expenditure does not qualify if the company obtains a <strong>right to publish, share, or otherwise communicate data</strong> in respect of which the licence is granted or service is provided to a third party, <em>other than</em> for the purposes of communications reasonably necessary for, or incidental to, the purposes of the relevant R&D.",
+        "<strong>Complete Exclusion of Qualifying Indirect Activities (QIAs):</strong> Unlike software, data licences and cloud computing costs qualify <strong>only when used in activity that directly resolves the scientific or technological uncertainty</strong>; they cannot be claimed for Qualifying Indirect Activities within the exhaustive list at paragraph 31 of the DSIT Guidelines."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "4.3 Consumable Items and Prototypes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong>section 1125 and section 1126 of CTA 2009</strong>, consumable items are <a href=\"/gb/faq/consumable-materials-transformed-rd\">materials transformed or used up</a> in the R&D process, including chemicals, raw materials, laboratory reagents, prototype components, test batches, trial runs, scrapped materials, <strong>water, fuel, and power</strong>. Where <a href=\"/gb/faq/utilities-heat-light-power-costs-rd\">electricity or utilities</a> serving an entire site are not separately metered, a reasonable, recorded apportionment (such as by floor area or staff numbers) is accepted by HMRC."
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong><a href=\"/gb/legislation/cta-2009-section-1126a\">section 1126A</a> of CTA 2009</strong> (in force since 1 April 2015), costs of consumable items incorporated into goods or prototypes that are <strong>sold or transferred in the ordinary course of business</strong> cannot be claimed. However, output that is scrapped, kept for testing, or sold solely as <strong>waste or scrap</strong> remains eligible, as sales of waste and scrap are not treated as being in the ordinary course of business."
+    },
+    {
+      "type": "subheading",
+      "text": "4.4 Externally Provided Workers (EPWs)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong><a href=\"/gb/legislation/cta-2009-section-1127\">sections 1127 to 1131</a> of CTA 2009</strong>, an <strong>Externally Provided Worker (EPW)</strong> is an individual who is not a director or employee of the claimant company, personally provides services under the claimant company's <strong>supervision, direction, or control</strong>, and is supplied through a third-party <strong>staff provider</strong> (such as an agency) where the payment does not constitute employment income of the worker apart from the agency worker rules. Payments to self-employed consultants contracting directly with the claimant or broad contracts beyond staff supply do not fall within the EPW category."
+    },
+    {
+      "type": "paragraph",
+      "text": "The measure of qualifying EPW expenditure depends on whether the claimant and the staff provider (and any staff controller) are connected:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Unconnected Staff Provider:</strong> Under <a href=\"/gb/legislation/cta-2009-section-1131\">section 1131</a>, if the company and staff provider are not connected and no election is made, qualifying expenditure is <strong>65%</strong> of the staff provision payment (limited to the portion relating to qualifying earnings).",
+        "<strong>Connected Staff Provider or Joint Election:</strong> Where the claimant, staff provider, and staff controller are connected persons—or make an irrevocable written <strong><a href=\"/gb/legislation/cta-2009-section-1130\">joint election under section 1130</a></strong> within <strong>two years from the end of the accounting period in which the contract was entered into</strong>—the 65% restriction does not apply. Instead, the claimant claims the <strong>lower</strong> of the staff provision payment and the staff provider's/controller's own relevant worker costs (counting qualifying earnings only), provided the payment and costs are brought into account in the provider's/controller's accounts for a period ending <strong>within 12 months</strong> after the claimant's accounting period end (otherwise the entire payment is excluded)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "For accounting periods beginning on or after <strong>1 April 2024</strong>, <strong>section 1132A of CTA 2009</strong> restricts EPW claims to <strong>\"qualifying earnings\"</strong>. A worker's earnings are qualifying earnings only if either (a) the staff controller or the claimant company is required to account to HMRC for <strong>both PAYE income tax and Class 1 NICs</strong> in respect of the whole or any part of those earnings, or (b) the earnings are attributable to overseas R&D falling within the overseas exception (or claimed under Northern Ireland ERIS). Overseas contract staff outside the UK payroll are excluded unless the <a href=\"/gb/faq/overseas-expenditure-rules-april-2024\">qualifying overseas expenditure exception</a> applies."
+    },
+    {
+      "type": "subheading",
+      "text": "4.5 Relevant Payments to Clinical Trial Subjects"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong><a href=\"/gb/legislation/cta-2009-section-1140\">section 1140</a> of CTA 2009</strong>, a separate statutory category covers <strong>100%</strong> of relevant payments made to the subjects/volunteers of clinical trials (such as volunteers testing a new drug or medical technique in pharmaceutical, biotech, life sciences, and medtech R&D)."
+    },
+    {
+      "type": "subheading",
+      "text": "4.6 Abolished and Statutorily Excluded Cost Categories"
+    },
+    {
+      "type": "paragraph",
+      "text": "Claimants must exclude the following non-qualifying items from Part 13 claims:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Contributions to Independent Research (Abolished from 1 April 2024):</strong> Under the legacy RDEC scheme, large companies could claim for payments made to qualifying independent research bodies (such as universities). Under the Merged RDEC scheme and ERIS, <strong>this category has been removed</strong> for accounting periods beginning on or after <strong>1 April 2024</strong>.",
+        "<strong>Capital Expenditure, Land, Rent, Rates, Production, and IP Costs:</strong> Capital expenditure on equipment, land, and buildings (which may instead qualify for <a href=\"/gb/faq/capital-expenditure-research-development-allowance\">100% R&D allowances</a> under Part 6 of CAA 2001 except for land), the cost of buying property, commercial rent, business rates, leasing costs, production and distribution costs, and the cost of patents and trademarks cannot be claimed under Part 13.",
+        "<strong>Exempt Foreign Permanent Establishments:</strong> Expenditure is disqualified if it is attributable to an <strong><a href=\"/gb/faq/overseas-branch-rd-tax-relief\">exempt foreign permanent establishment</a></strong>."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The table below summarises the qualifying expenditure categories, their qualifying percentages, QIA rules, and territorial rules under Part 13 of CTA 2009."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Qualifying Cost Category",
+        "Unconnected Qualifying %",
+        "Connected Qualifying %",
+        "Eligible for Qualifying Indirect Activities?",
+        "Subject to Overseas Restriction?"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "<strong>1. Staffing Costs</strong>",
+            "<strong>100%</strong> <em>(Direct employees/directors only)</em>",
+            "N/A <em>(Group recharges excluded unless EPW)</em>",
+            "<strong>Yes</strong> <em>(Project-specific QIAs only)</em>",
+            "<strong>No</strong> <em>(Subject only to the foreign PE exclusion)</em>"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>2. Software Licences</strong>",
+            "<strong>100%</strong> <em>(Apportioned for R&D use)</em>",
+            "<strong>100%</strong> <em>(Apportioned for R&D use)</em>",
+            "<strong>Yes</strong> <em>(Project-specific QIAs only)</em>",
+            "<strong>No</strong> <em>(Subject only to the foreign PE exclusion)</em>"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>3. Data Licences & Cloud Computing</strong>",
+            "<strong>100%</strong> <em>(Apportioned for direct R&D use)</em>",
+            "<strong>100%</strong> <em>(Apportioned for direct R&D use)</em>",
+            "<strong>No — Statutorily Excluded</strong>",
+            "<strong>No</strong> <em>(Subject only to the foreign PE exclusion)</em>"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>4. <a href=\"/gb/glossary/consumable-items\">Consumable Items</a> (Water, Fuel, Power, Materials)</strong>",
+            "<strong>100%</strong> <em>(Excludes items sold in ordinary course of business)</em>",
+            "<strong>100%</strong> <em>(Subject to the sold-goods exclusion)</em>",
+            "<strong>Yes</strong> <em>(Project-specific QIAs only)</em>",
+            "<strong>No</strong> <em>(Subject only to the foreign PE exclusion)</em>"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>5. Externally Provided Workers (EPWs)</strong>",
+            "<strong>65%</strong> of qualifying staff provision payment",
+            "<strong>Up to 100%</strong> <em>(Lower of payment or provider's relevant cost, for <a href=\"/gb/legislation/cta-2009-section-1129\">connected persons</a> or by election)</em>",
+            "<strong>Yes</strong> <em>(If supervised in project QIA)</em>",
+            "<strong>Yes</strong> — Must be UK PAYE & Class 1 NIC liable or meet the overseas exception (except NI ERIS)"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>6. Contracted-Out R&D (Contractor Payments)</strong>",
+            "<strong>65%</strong> of qualifying contractor payment",
+            "<strong>Up to 100%</strong> <em>(Lower of payment or contractor's relevant cost, excluding sub-contractors)</em>",
+            "<strong>Yes</strong> <em>(Insofar as part of contracted-out R&D)</em>",
+            "<strong>Yes</strong> — Must be undertaken in the UK or meet the overseas exception (except NI ERIS)"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>7. <a href=\"/gb/glossary/clinical-trials-payments\">Clinical Trial Subject Payments</a></strong>",
+            "<strong>100%</strong> of payments to trial volunteers",
+            "<strong>100%</strong>",
+            "<strong>No</strong> <em>(Direct trial participation only)</em>",
+            "<strong>No</strong> <em>(Direct volunteer payments not restricted)</em>"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "5. Contracted-Out R&D, Repeal of Subsidised Expenditure, and Overseas Restrictions"
+    },
+    {
+      "type": "subheading",
+      "text": "5.1 The Reformed Contracted-Out R&D Rules"
+    },
+    {
+      "type": "paragraph",
+      "text": "The rules governing contracted-out R&D represent the most significant operational shift under the Finance Act 2024. Under the pre-1 April 2024 SME scheme, an SME performing R&D could often still claim SME relief under commercial contracts unless the R&D was specifically contracted out to it under <a href=\"/gb/legislation/cta-2009-section-1052\">section 1052</a>, while large companies under legacy RDEC had narrow subcontracting rights. For accounting periods beginning on or after <strong>1 April 2024</strong>, Schedule 1 to the Finance Act 2024 unified the rules across both the Merged RDEC scheme and ERIS around a single principle: <strong>only the party who takes the decision to undertake or initiate R&D is able to claim R&D tax relief</strong>."
+    },
+    {
+      "type": "subheading",
+      "text": "1. Statutory Definition of \"Contracted-Out R&D\""
+    },
+    {
+      "type": "paragraph",
+      "text": "Under rewritten <strong><a href=\"/gb/legislation/cta-2009-section-1133\">section 1133</a> of CTA 2009</strong>, a person (\"Customer A\") <strong>contracts out</strong> research and development if and only if <strong>all three conditions</strong> are met:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>Contract for Activities:</strong> The person enters into a contract (which may be written, verbal, or implied) under which activities are to be undertaken for it (whether by another party to the contract or by a sub-contractor);",
+        "<strong>Inclusion of R&D:</strong> The activities undertaken to meet the obligations owed under the contract include research and development; and",
+        "<strong>Reasonable Assumption of Intention or Contemplation:</strong> It is <strong>reasonable to assume, having regard to the terms of the contract and any surrounding circumstances</strong>, that the person <strong>intended or contemplated</strong> when entering into the contract that <strong>research and development of that sort</strong> would be undertaken to meet those obligations."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The R&D that is \"contracted out\" is the R&D included in the contractual activities to the extent that the intention or contemplation condition is satisfied; it is contracted out \"to\" the party to the contract who undertakes those obligations and <strong>any sub-contractor</strong> (including any sub-contractor at one or more removes from the contract) who undertakes contractual responsibility for the activities needed to meet those obligations; and a payment that relates only partly to contracted-out R&D is apportioned on a just and reasonable basis."
+    },
+    {
+      "type": "subheading",
+      "text": "2. HMRC's Legal and Evidential Interpretation of \"Intended or Contemplated\""
+    },
+    {
+      "type": "paragraph",
+      "text": "As set out in HMRC's guidance, determining whether Customer A \"intended or contemplated\" that \"R&D of that sort\" would be done requires a substantive factual inquiry:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Meaning of \"Intended or Contemplated\":</strong> \"Contemplated\" does not indicate a minor or fleeting consideration, but a more substantial intention (\"to think about intently and at length; consider calmly\"). It requires a specific appreciation of what R&D will be done and the ability to understand and specify that, going beyond mere awareness. Even if Customer A has detailed knowledge, Customer A does <em>not</em> intend R&D to be done if it is <strong>indifferent as a matter of fact</strong> to how Contractor B delivers the contract deliverables.",
+        "<strong>Meaning of \"R&D of That Sort\" (\"The What\" vs. \"The How\"):</strong> R&D can only be contracted out by Customer A to the extent that A intends or contemplates that a particular sort of activity be carried out. This does not require Customer A to know, describe, or specify the work to be carried out in every detail (\"the how\"), but work that falls substantially outside of or beyond A's intention (\"the what\") cannot be R&D contracted out by A.",
+        "<strong>Surrounding Circumstances Examined in the Round:</strong> When contract terms are not obvious, HMRC examines factors in the round, including: intellectual property (IP) ownership, financial risk in undertaking the work, autonomy in execution, means of exploitation, the decision-making process, the experience and seniority of decision-takers, and whether Contractor B specialises in providing R&D services. Where parties discuss and reach an agreement on who claims (whether in writing or not), HMRC regards this agreement as persuasive if evidenced, unless statutory rules were misapplied or key circumstances ignored.",
+        "<strong>Pre-Contract / Scoping Activity at Contractor's Own Risk:</strong> Preliminary work (such as scoping or pre-work, illustrated by an HMRC pharmaceutical sector example) carried out by a potential contractor at its own risk prior to entering into a contract can be eligible for R&D relief by that contractor, even if a contract for follow-up implementation/delivery work is later agreed upon and even if that subsequent contract reimburses the contractor for those pre-contract activities. Reimbursement does not stop the contractor from claiming or allow the client to claim for the pre-contract work; only the implementation/delivery work done after the contract is agreed upon is R&D intended by the client.",
+        "<strong>Application to Relevant R&D and Distinct Projects:</strong> If activities do not form part of relevant R&D for Customer A, barring exceptional circumstances, any R&D done by Contractor B to fulfil the contract is <em>not</em> R&D contracted out by A to B. Conversely, activities that are relevant R&D of A, but are not relevant R&D of B, will be R&D contracted out by A to B if the statutory conditions are met, whether or not B is aware of A's R&D project. Furthermore, if there is R&D contracted out by A to B, which is distinct from other relevant R&D of B carried out in order to fulfil that contract, B's distinct relevant R&D is <strong>not</strong> R&D contracted out to B by A and can be claimed by B."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "3. Who Claims Under Each Contractual Scenario"
+    },
+    {
+      "type": "paragraph",
+      "text": "The statutory interaction between Customer A and Contractor B operates across four permutations:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>Customer A Does Not Intend/Contemplate R&D (Contractor B Initiates R&D):</strong> If Customer A enters into a contract without intending or contemplating R&D, the R&D is <strong>not contracted out</strong> to Contractor B. <strong>Contractor B claims</strong> for its own in-house R&D expenditure under <strong><a href=\"/gb/legislation/cta-2009-section-1042d\">section 1042D</a></strong> (Merged RDEC) or <strong>section 1052</strong> (ERIS).",
+        "<strong>Customer A Intends/Contemplates R&D and is an Eligible UK Taxpaying Company:</strong> The R&D is <strong>contracted out</strong> by Customer A to Contractor B under section 1133. <strong>Contractor B is barred from claiming</strong> (because the in-house and contracted-out expenditure conditions require that the R&D is <em>not</em> contracted out to the company). Instead, <strong>Customer A claims</strong> for the qualifying element of the contractor payment under <strong><a href=\"/gb/legislation/cta-2009-section-1042e\">section 1042E</a></strong> (Merged RDEC) or <strong>section 1053</strong> (ERIS). Under <strong><a href=\"/gb/legislation/cta-2009-section-1136\">section 1136</a></strong>, if Contractor B is unconnected and no joint election is made, Customer A claims <strong>65%</strong> of the relevant UK or qualifying overseas portion of the contractor payment. Under <strong>section 1134</strong>, if Contractor B is a connected person—or if both parties make an irrevocable written <strong><a href=\"/gb/legislation/cta-2009-section-1135\">joint election under section 1135</a></strong> within <strong>two years from the end of the accounting period in which the contract was entered into</strong> (with no statutory provision for extending this time limit)—Customer A claims up to <strong>100%</strong>, equal to the <strong>lower</strong> of the payment and Contractor B's \"relevant expenditure\" (brought into account in accordance with GAAP on staff, software, data, cloud, consumables, EPWs, and clinical trial payments). Crucially, under <strong><a href=\"/gb/legislation/cta-2009-section-1134\">section 1134</a></strong>, contractor payments made by Contractor B to another party (subcontractor) do <strong>not</strong> form part of B's relevant expenditure and therefore <strong>cannot</strong> flow into Customer A's connected-party claim.",
+        "<strong>The \"Irrelievable Client\" Exception:</strong> Even where Contractor B carries out R&D contracted out to it by Customer A (so B is not the decision-maker), <strong>Contractor B can still claim</strong> under <strong><a href=\"/gb/legislation/cta-2009-section-1042f\">section 1042F</a></strong> (Merged RDEC) or <strong>section 1053A</strong> (ERIS) if every person by whom the R&D is contracted out to B is an <strong>\"irrelievable client\"</strong>—meaning Customer A is either (a) an <strong>ineligible company</strong> within <strong>section 1142</strong>, or (b) <strong>any person not acting in the course of a trade, profession, or vocation within the charge to tax</strong> in relation to the contracting out of the R&D (such as an overseas client not within the charge to UK Corporation Tax or a government/non-trading body).",
+        "<strong>Transitional Rules:</strong> Under the transitional rules where Customer A and Contractor B have accounting periods straddling 1 April 2024, if Contractor B is still able to claim for the work it does for A under the old RDEC scheme, Customer A cannot claim; conversely, if Customer A is still able to claim for the work it is paying B to do under the old SME scheme, Contractor B cannot claim (and anti-gap provisions ensure entitlement where old-scheme exclusions would otherwise create a gap)."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "5.2 Repeal of the Subsidised Expenditure Disqualification"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under the legacy SME scheme (in force for accounting periods beginning <strong>before 1 April 2024</strong>), <strong><a href=\"/gb/legislation/cta-2009-section-1138\">section 1138</a> of CTA 2009</strong> disqualified expenditure from the SME scheme (forcing it into legacy RDEC) if it was <strong>\"subsidised\"</strong> under any of three limbs:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong><a href=\"/gb/glossary/notified-state-aid\">Notified State Aid</a>:</strong> Where a State aid notified to and approved by the European Commission (such as many historical Innovate UK awards) was obtained in respect of <em>any</em> expenditure attributable to an R&D project, <strong>all the expenditure on that entire project</strong> was subsidised, not only the funded part.",
+        "<strong>Non-Notified Grant or Subsidy:</strong> Where a <a href=\"/gb/glossary/grant-funding\">grant or subsidy</a> that was not a notified State aid was obtained, expenditure was subsidised <strong>only to the extent of the grant</strong> (for example, under the old rules for a profitable SME with a period beginning 1 January 2024 spending £100,000 on R&D with a £60,000 non-notified grant, the unsubsidised £40,000 stayed in the SME scheme at the 86% deduction worth 21.5p per £1 at 25% CT = £8,600, while the subsidised £60,000 went into old RDEC at 20% worth 15p per £1 after CT = £9,000, costing £3,900 compared to £12,900 under the SME scheme).",
+        "<strong>Expenditure Otherwise Met Directly or Indirectly by Another Person:</strong> The catch-all limb relied upon by HMRC in enquiries until rejected by the First-tier Tribunal in <em>Quinn (London) Ltd v HMRC</em> (2021), <em>Collins Construction Ltd v HMRC</em> (2024), and <em>Stage One Creative Services Ltd v HMRC</em> (2024)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "<strong>Omission Under the Reformed Regimes (From 1 April 2024):</strong> For accounting periods beginning on or after <strong>1 April 2024</strong>, <strong>section 1138 of CTA 2009 has been omitted</strong> under Schedule 1 to the Finance Act 2024. Consequently, under both the <strong>Merged RDEC Scheme</strong> and <strong>ERIS</strong>, receiving an <a href=\"/gb/faq/government-grants-impact-rd-tax-credits\">Innovate UK grant</a> or other pure subsidy no longer disqualifies or restricts a company's R&D claim (provided the funding is a grant rather than a commercial contract under which R&D is contracted out to the company under section 1133)."
+    },
+    {
+      "type": "subheading",
+      "text": "5.3 Restrictions on Overseas R&D Expenditure"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong>section 1138A (\"Externally provided workers and contractors: R&D undertaken abroad\")</strong> and <strong>section 1132A (\"Qualifying earnings\")</strong> of CTA 2009, the <a href=\"/gb/glossary/overseas-expenditure-restriction\">overseas restriction</a> applies to two categories of qualifying expenditure under both the Merged RDEC scheme and ERIS for accounting periods beginning on or after <strong>1 April 2024</strong>:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong><a href=\"/gb/faq/externally-provided-workers-epw-rd\">Externally Provided Workers</a>:</strong> Only qualifying earnings count—meaning earnings subject wholly or partly to UK PAYE and Class 1 NICs, or earnings attributable to overseas R&D that falls within the overseas exception.",
+        "<strong><a href=\"/gb/faq/overseas-subcontractors-rd-restrictions\">Contractor Payments</a>:</strong> Only the relevant portion counts—meaning the amount for R&D carried out in the United Kingdom plus any overseas R&D within the overseas exception.",
+        "<strong>In-House Staff and Other Categories Unaffected:</strong> The restriction bites on work bought in through contractors and staff providers, <em>not</em> on the claimant's own employees (nor on software, data licences, cloud computing, or consumables)."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "The Three Cumulative Conditions for Qualifying Overseas R&D"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong><a href=\"/gb/legislation/cta-2009-section-1138a\">section 1138A</a></strong>, overseas R&D qualifies if and only if there are <strong>conditions necessary for the purposes of the R&D</strong> that:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>Are not present in the United Kingdom</strong>;",
+        "<strong>Are present in the location in which the R&D is undertaken</strong>; and",
+        "<strong>It would be wholly unreasonable for the company to replicate in the United Kingdom</strong>."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Under the legislation and HMRC's guidance, \"necessary\" takes its ordinary meaning (if the R&D cannot proceed unless the condition is met, it is necessary), and qualifying conditions include <strong>(i) geographical, environmental, or social conditions</strong> and <strong>(ii) legal or regulatory requirements</strong> as a result of which the R&D may not be undertaken in the UK. HMRC's examples of qualifying conditions include: the incidence of a disease, or the availability of suitable or willing clinical trial participants; animal or plant distribution; physical features such as deep oceans, high altitude, seismic conditions, or particular geology; access to machinery or facilities (including time pressure where a UK facility does not yet exist), or to a centre of expertise such as a university research group that carries out the R&D; reliable access to essential materials where supply interruption is a real risk; and legislation, regulator decisions, or accreditation body requirements mandating that the work be done in a particular place or way. Each activity is judged separately: the fact that a clinical trial must happen abroad does not automatically mean that project management or data analysis linked to it also qualifies, although HMRC accepts the whole cost where splitting those tasks out to another provider would be unreasonable."
+    },
+    {
+      "type": "paragraph",
+      "text": "Conversely, the legislation explicitly <strong>excludes</strong> conditions relating to <strong>(i) the cost of the R&D</strong> and <strong>(ii) the availability of workers to carry out the R&D</strong>. HMRC's examples confirm that: (1) a company that cannot recruit enough AI specialists in the UK and engages overseas workers through a staff provider cannot claim those costs; (2) a company using specialists in Switzerland for pre-clinical research because the leading experts are there fails the test because availability of workers cannot satisfy the condition (nor does being close to a leading university research group that merely advises but does not carry out the R&D); and (3) a company choosing a cheaper overseas trial site fails the test because cost alone cannot satisfy section 1138A."
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>HMRC Numerical Example:</strong> Company A and Company B are unconnected, and no joint election is made. B invoices A for <strong>£100,000</strong> of activities, of which <strong>£50,000</strong> relates to R&D contracted out from A to B within section 1133. Of this contracted-out R&D, <strong>£25,000</strong> relates to UK activity, and <strong>£25,000</strong> relates to overseas activity to which section 1138A does <em>not</em> apply. Company A pays the entire amount before making its claim to Merged RDEC. Company A's qualifying expenditure is £25,000 × 65% = <strong>£16,250</strong>."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "5.4 Northern Ireland Enhanced R&D Intensive Support (NI ERIS) and EU De Minimis State Aid Rules"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under the <strong>Finance Act 2025</strong> (taking effect for claims made on or after <strong>30 October 2024</strong>), special statutory provisions apply to loss-making, R&D-intensive SMEs that have a <strong>registered office in Northern Ireland</strong> and claim ERIS (<strong>NI ERIS</strong>):"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Exemption from Overseas Restrictions:</strong> For companies claiming ERIS under the Northern Ireland provisions, the restrictions on relief for overseas spend on <strong>contracted-out R&D</strong> and <strong>externally provided workers do not apply</strong> for the purposes of any claim under NI ERIS.",
+        "<strong>Three-Year Rolling <em>De Minimis</em> State Aid Ceiling:</strong> Claims to NI ERIS are subject to a <strong>3-year <a href=\"/gb/glossary/de-minimis-aid\"><em>de minimis</em></a> State aid limit</strong> (aggregated across the business and linked group enterprises over the 3-year period ending on the claim date, where one enterprise controls alone or via shareholder agreement a majority of voting rights in another). The <strong>\"additional benefit amount\" (N)</strong> for an NI ERIS claim is the amount by which the benefit of the claim under ERIS exceeds the benefit of an equivalent claim for RDEC under the Merged Scheme, calculated using the formula: N = (A + B + C) − D where A is the reduction in the company's Corporation Tax liability for any accounting period resulting from its Chapter 2 relief, B is the reduction in other companies' Corporation Tax liability from a loss arising from that relief and surrendered as group relief, C is the R&D tax credit to which the company is entitled and which it claims for the period, and D is the net value of the Merged RDEC that the company would have been entitled to had the Chapter 2 expenditure instead been claimed under Chapter 1A of Part 13 of CTA 2009 (the initial expenditure credit less the Step 2 notional tax deduction). The maximum 3-year <em>de minimis</em> ceilings by sector are: <strong>€300,000</strong> under the general sector; <strong>€50,000</strong> under the agriculture sector (primary production of agricultural products); and <strong>€30,000</strong> under the aquaculture and fishery sector (where several sectors apply, the combined amount must not exceed €300,000). If the <a href=\"/gb/glossary/state-aid\">State aid</a> limit is exceeded, the entire amount falling under <em>de minimis</em> State aid is withdrawn (and where a company is out of time to amend its AIF to correct an EU Register State aid declaration, HMRC directs writing to rdnieris.incentivesreliefs@hmrc.gov.uk with the subject \"EU Register amendment\").",
+        "<strong>Fallback to Merged RDEC Above the Limit:</strong> For any expenditure above the <em>de minimis</em> limit, the company can claim <strong>Merged RDEC</strong> under Chapter 1A, provided it satisfies the Merged RDEC rules—including the overseas restrictions under sections 1138A and 1132A, which <em>do</em> apply to residual amounts claimed under the Merged Scheme.",
+        "<strong>Statutory Opt-Out Election:</strong> A Northern Ireland-registered SME can choose to <strong>opt out</strong> of the Northern Ireland provisions (becoming subject to the same ERIS rules as companies elsewhere in the UK, with no <em>de minimis</em> State aid limit but with the overseas restrictions applying) if its business activities involve <strong>no element of trade in goods</strong> and <strong>no relevant activities in relation to the electricity market</strong> (defined as the generation, transmission, distribution, supply, wholesale trading, and cross-border exchange of electricity). The opt-out, made by written notice under <strong>section 1112J of CTA 2009</strong>, is declared on the online Additional Information Form at the time of submitting the R&D claim."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "6. Complementary UK Capital and Innovation Tax Incentives (RDAs, Patent Box, and Full Expensing)"
+    },
+    {
+      "type": "subheading",
+      "text": "6.1 Research and Development Capital Allowances (RDAs)"
+    },
+    {
+      "type": "paragraph",
+      "text": "While revenue expenditure on R&D is relieved under Part 13 of CTA 2009, capital expenditure on R&D is relieved separately through <strong><a href=\"/gb/glossary/research-and-development-allowances-rdas\">Research and Development Allowances (RDAs)</a></strong> under <strong>Part 6 of the Capital Allowances Act 2001</strong>. Part 6 of CAA 2001 writes <strong>100%</strong> of the qualifying capital cost off against trading profits in the period it is incurred rather than over decades. Under <strong>section 439 of CAA 2001</strong>, two kinds of capital spending qualify: (1) <a href=\"/gb/glossary/capital-expenditure\">capital expenditure</a> incurred <strong>for carrying out R&D</strong> (such as test rigs, test equipment, and pilot plants), and (2) capital expenditure incurred <strong>for providing facilities for carrying out R&D</strong> (which takes in the assets and buildings used by the people doing the work, so building a new R&D facility or laboratory qualifies in full for its construction cost). The expenditure must be capital expenditure incurred by a person on R&D directly undertaken by that person or on their behalf, and either the person carries on a trade when it is incurred and the R&D relates to that trade, or, after incurring it, the person sets up and commences a trade connected with the R&D (a person carrying on a profession or vocation is not entitled to RDAs)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong>section 437 of CAA 2001</strong>, R&D is defined by reference to normal accounting practice and the Secretary of State's (DSIT) Guidelines—the same Guidelines that govern <a href=\"/gb/faq/what-are-rd-tax-credits\">R&D tax credits</a>—with one addition: <strong>oil and gas exploration and appraisal is expressly within the RDA definition</strong>. Three categories of capital expenditure are excluded from Part 6 RDAs:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Land:</strong> No allowances are due for expenditure on the acquisition of, or of rights in or over, land; buying a site with a research building on it requires apportioning the price between the excluded land and the qualifying building on a just and reasonable basis.",
+        "<strong>Intellectual Property Rights:</strong> Expenditure on acquiring rights in R&D, or rights arising out of R&D (such as buying in a patent or a licence), is excluded from RDAs because patent rights have their own allowances under Part 8 of CAA 2001.",
+        "<strong>Dwellings (Subject to the 25% Relieving Rule):</strong> Dwellings are excluded, except that where part of a building is a dwelling and the rest is used for R&D, and <strong>no more than a quarter (25%)</strong> of the capital expenditure on the whole building is referable to the dwelling, the <strong>whole building</strong> is treated as used for R&D (other mixed-use buildings are apportioned on a just and reasonable basis)."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "6.2 Interaction with Permanent Full Expensing and the Annual Investment Allowance"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under the <strong>Finance (No. 2) Act 2023</strong> and the <strong>Finance Act 2024</strong> (which removed the requirement that expenditure be incurred before 1 April 2026), companies can claim permanent <strong>100% Full Expensing</strong> and the <strong>50% First-Year Allowance (FYA)</strong> on qualifying plant and machinery, alongside the permanent <strong>£1,000,000 <a href=\"/gb/glossary/annual-investment-allowance-aia\">Annual Investment Allowance (AIA)</a></strong>. Even with permanent Full Expensing and the £1m AIA, Part 6 RDAs remain vital because they cover the <strong>full construction cost of R&D buildings and laboratory facilities</strong> in the period incurred rather than writing the cost off over decades."
+    },
+    {
+      "type": "subheading",
+      "text": "6.3 The UK Patent Box Regime and the Modified Nexus R&D Fraction (CTA 2010)"
+    },
+    {
+      "type": "paragraph",
+      "text": "A company can claim R&D tax relief and use the <strong><a href=\"/gb/glossary/patent-box-regime\">Patent Box</a></strong> together on the exact same invention because the two reliefs apply at different stages: R&D relief rewards the cost of developing the invention (whether or not the project ever makes money), whereas the Patent Box taxes the relevant IP profit it earns once patented and selling at <strong>10%</strong> instead of the main Corporation Tax rate, provided the invention is protected by a granted patent or similar qualifying right. Furthermore, HMRC's manual confirms that the R&D does not need to have been claimed for R&D tax relief to count in the Patent Box calculation, and <strong>Schedule 1 to FA 2024</strong> amended the Patent Box provisions of <strong>CTA 2010</strong> so that Patent Box calculations cross-refer to Chapter 1A of Part 13 of CTA 2009."
+    },
+    {
+      "type": "paragraph",
+      "text": "The link between the two regimes is the <strong>R&D fraction</strong> (the OECD nexus fraction) in <strong>section 357BLA of the Corporation Tax Act 2010</strong>, which scales the Patent Box benefit for each sub-stream of IP income to the R&D the company actually carried out itself or through unconnected subcontractors. Under <strong>section 357BLA and section 357BLB of CTA 2010</strong>, the R&D fraction is the lower of <strong>1</strong> and:"
+    },
+    {
+      "type": "paragraph",
+      "text": "(D + S1) × 1.3 / (D + S1 + S2 + A)"
+    },
+    {
+      "type": "paragraph",
+      "text": "where <strong>D</strong> is direct expenditure on relevant R&D carried out by the company itself in-house (which, following the <strong>Finance (No. 2) Act 2023</strong>, includes <strong>data licences and cloud computing services</strong>), <strong>S1</strong> is qualifying expenditure on relevant <a href=\"/gb/glossary/subcontracted-rd\">R&D subcontracted</a> to <strong>unconnected persons</strong>, <strong>S2</strong> is qualifying expenditure on relevant R&D subcontracted to <strong>connected persons</strong>, and <strong>A</strong> is qualifying expenditure on <strong>acquiring the qualifying IP right or an exclusive licence</strong>. The fraction is 1 where there are no acquisition costs and all R&D is done in-house or by unconnected third-party subcontractors, and the 1.3 uplift allows up to about 30% of the R&D to sit with connected parties or acquisitions without reducing the fraction below 1. Groups that centralise development in one company and hold patents in another connected company must model the fraction carefully, keep project records by patent, use streaming to separate relevant IP income, and make the Patent Box election within <strong>two years</strong> after the end of the accounting period in which the profits arose."
+    },
+    {
+      "type": "heading",
+      "text": "7. Governance, Mandatory Pre-Filing Gates, Filing Deadlines, and Tax Return Mechanics"
+    },
+    {
+      "type": "subheading",
+      "text": "7.1 Institutional Governance Framework"
+    },
+    {
+      "type": "paragraph",
+      "text": "Administration and policy oversight of UK R&D tax incentives are divided among four public bodies: <strong>HM Treasury</strong> (responsible for fiscal policy and Treasury regulations under CTA 2009 and CTA 2010); <strong>His Majesty's Revenue and Customs (HMRC)</strong> (responsible for administering claims, maintaining the <strong>Corporate Intangibles Research and Development Manual (CIRD)</strong>, conducting compliance enquiries, and enacting secondary procedural regulations such as <strong>SI 2023/813</strong>); the <strong><a href=\"/gb/glossary/department-for-science-innovation-and-technology-dsit\">Department for Science, Innovation and Technology (DSIT)</a></strong> (responsible for issuing the statutory <em>Guidelines on the Meaning of Research and Development for Tax Purposes</em>, most recently updated on <strong>7 March 2023</strong>); and <strong>Innovate UK</strong> (which administers direct R&D grants)."
+    },
+    {
+      "type": "subheading",
+      "text": "7.2 Mandatory Gate 1: The Claim Notification Form (CNF)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Enacted by <strong>Part 1 of Schedule 1 to the Finance (No. 2) Act 2023</strong> (and carried into the Merged RDEC scheme by <strong><a href=\"/gb/legislation/cta-2009-section-1042c\">section 1042C</a> of CTA 2009</strong>), the <strong>Claim Notification</strong> requirement applies to accounting periods beginning on or after <strong>1 April 2023</strong>. At Budget 2026, the government announced that it proposes to remove the claim notification requirement for R&D claims made on or after <strong>1 April 2027</strong>; until that change is legislated and takes effect, the rules below continue to apply."
+    },
+    {
+      "type": "subheading",
+      "text": "1. The Statutory Claim Notification Period"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong>section 1142A</strong>, the \"claim notification period\" is anchored to the company's <strong>period of account</strong> (the period covered by the company's accounts), rather than its Corporation Tax accounting period:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Start Date:</strong> The first day of the period of account which is the same as the accounting period in respect of which the claim is made, or within which that accounting period falls.",
+        "<strong>End Date (Hard Statutory Gate):</strong> The last day of the period of <strong>six months</strong> beginning with the first day after that period of account ends. For example, a year-end of 30 June gives a notification deadline of <strong>31 December</strong>, and a year-end of 31 December gives a notification deadline of <strong>30 June</strong>. Where a company draws up long accounts exceeding 12 months (for example, an 18-month period of account running from 1 January 2024 to 30 June 2025), a <strong>single notification window</strong> covers all accounting periods within that period of account (closing on 31 December 2025). Conversely, shortening a company's year-end moves the notification deadline to an earlier date (e.g., shortening a 31 December year-end to 30 September moves the notification deadline from 30 June to <strong>31 March</strong>)."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "2. Who Must Notify and the \"Retroactive Amendment Trap\" in the 3-Year Look-Back Rule"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under the claim notification provisions of CTA 2009, a company cannot make an R&D claim after the end of the 6-month claim notification period unless one of <strong>three conditions</strong> is met:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "The company delivers the R&D claim itself on or before the last day of the 6-month claim notification period;",
+        "The company makes a valid electronic <strong><a href=\"/gb/faq/rd-claim-notification-requirement\">claim notification</a></strong> in respect of the claim within the 6-month claim notification period; or",
+        "The company has made a valid R&D claim during the <strong>3-year period ending with the last day of the claim notification period</strong> (or the accounting period falls within the same period of account as another accounting period for which the company has made an R&D claim or claim notification)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "<strong>Critical Statutory Trap — Disregard of Post-1 April 2023 Amendments for Pre-1 April 2023 Periods:</strong> When applying the 3-year look-back test, the statute explicitly directs: <strong>ignore any R&D claim for an accounting period beginning before 1 April 2023 that is included in the company's tax return only by virtue of an amendment made on or after 1 April 2023</strong>. Consequently, making a <a href=\"/gb/glossary/retrospective-claim\">backdated R&D claim</a> by amending a return on or after 1 April 2023 for a period that began before 1 April 2023 does <em>not</em> count as a prior claim for the 3-year test and does not remove the need to notify for later periods."
+    },
+    {
+      "type": "subheading",
+      "text": "3. Mandatory Content of the Claim Notification Form"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong>SI 2023/813</strong> (which came into force on 8 August 2023), a <a href=\"/gb/glossary/rd-claim-notification\">claim notification</a> must be delivered electronically and must include: (1) the company's registered name and Unique Taxpayer Reference (UTR); (2) the name, role, telephone number, and email address of the <strong>responsible company officer</strong>; (3) the name (or registered number), agent reference number, business/trading name, principal business address, email address, telephone number, and role (whether acting on the R&D claim only, or on both the R&D claim and other tax matters) of any <strong>agent(s) or tax adviser(s)</strong>; and (4) the start and end dates of the accounting period and period of account, the number of R&D projects, and a high-level overview of the R&D projects for the period of account. The claim notification is a hard gate with no late route and no right of appeal; if a required notification was not made, the company is barred from making a claim in respect of that expenditure."
+    },
+    {
+      "type": "subheading",
+      "text": "7.3 Mandatory Gate 2: The Additional Information Form (AIF)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Enacted by <strong>Schedule 1 to the Finance (No. 2) Act 2023</strong> (inserting <strong>Paragraph 83EA</strong> into Schedule 18 to FA 1998) and specified by <strong>SI 2023/813</strong>, the online <strong><a href=\"/gb/glossary/additional-information-form-aif\">Additional Information Form (AIF)</a></strong> is mandatory for <strong>all R&D claims made on or after 8 August 2023</strong>, including claims made in amended returns."
+    },
+    {
+      "type": "subheading",
+      "text": "1. The Strict Submission Sequencing Rule and Summary Removal Under Paragraph 83EB"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong>Paragraph 83EA of Schedule 18 to FA 1998</strong>, an R&D claim is <strong>invalid</strong> unless the company provides the required additional information to HMRC <strong>no later than the date on which the claim is made or amended</strong>. If both the AIF and the Company Tax Return (CT600) are submitted on the same day, the <strong>AIF must be submitted first</strong>, followed by the CT600. If the CT600 is submitted before the AIF, the R&D claim is invalid and rejected: under <strong>Paragraph 83EB of Schedule 18 to FA 1998</strong> (\"Removal from return of claims made in error\"), HMRC will remove the R&D claim from the return, which can prevent the company from submitting a valid claim if it is close to the 2-year amendment deadline. One AIF must be completed per <strong><a href=\"/gb/glossary/accounting-period\">accounting period</a></strong> (so a 16-month or 18-month period of account split into two accounting periods requires <strong>two separate AIFs</strong>, and each company in a group must submit using its own Government Gateway account rather than a \"Group Tax Manager\" account)."
+    },
+    {
+      "type": "subheading",
+      "text": "2. Mandatory Project Description Quotas"
+    },
+    {
+      "type": "paragraph",
+      "text": "The number of projects that must be described in detail in the AIF depends on the total number of R&D projects covered by the claim:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Total Number of R&D Projects in the Claim",
+        "Mandatory Number of Projects to Describe in the AIF",
+        "Minimum Qualifying Expenditure Coverage Required"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "<strong>1 to 3 projects</strong>",
+            "<strong>All of them (100% of projects)</strong>",
+            "<strong>100%</strong> of total <a href=\"/gb/glossary/qualifying-rd-expenditure\">qualifying R&D expenditure</a>"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>4 to 10 projects</strong>",
+            "<strong>At least 3 projects</strong>",
+            "Must together account for <strong>at least 50%</strong> of total qualifying R&D expenditure"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>More than 10 projects</strong>",
+            "<strong>At least 3 projects (up to a maximum of 10 projects)</strong>",
+            "Must together account for <strong>at least 50%</strong> of total qualifying R&D expenditure; if reaching 50% would require describing more than 10 projects, the company must describe the <strong>10 projects with the highest qualifying expenditure</strong>"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Where an accounting period includes claims under two different schemes (for example, SME/ERIS and RDEC/Merged RDEC), these project selection requirements apply to <strong>each scheme claim separately</strong>."
+    },
+    {
+      "type": "subheading",
+      "text": "3. Technical Fields, Cost Breakdowns, Senior Officer Sign-Off, and Agent Registration"
+    },
+    {
+      "type": "paragraph",
+      "text": "For each described project, the AIF requires six substantive technical and financial fields: (1) the <strong>main <a href=\"/gb/glossary/scientific-or-technological-field\">field of science or technology</a></strong>; (2) the <strong>baseline level of existing scientific or technological knowledge</strong> at the start of the project that the company planned to advance; (3) the <strong>advance in scientific or technological knowledge</strong> that the company aimed to achieve; (4) the <strong>scientific or technological uncertainties</strong> faced; (5) <strong>how the project sought to overcome those uncertainties</strong> (direct R&D activities and qualifying indirect activities, including work that failed as well as succeeded); and (6) the <strong>tax relief scheme claimed and exact qualifying expenditure</strong> allocated to the project broken down by cost category. An optional <a href=\"/gb/faq/rd-claim-technical-report-narrative\">supporting R&D report</a> may also be submitted online with the CT600 or emailed to RD.IncentivesReliefs@hmrc.gov.uk."
+    },
+    {
+      "type": "paragraph",
+      "text": "In addition, the AIF requires: the company's UTR, VAT number, Employer PAYE reference, and SIC code; the accounting period and period of account start and end dates (which must match the CT600); qualifying expenditure broken down across each category and the amount of each category attributable to <strong>qualifying indirect activities</strong>; PAYE cap exception details and EPW headcount/employer PAYE references; R&D intensity total relevant costs and connected company costs; Northern Ireland CRN (NI followed by 6 digits), trading sector, 3-year <em>de minimis</em> State aid declarations, or Northern Ireland opt-out declaration; the <strong>main senior internal R&D contact / responsible company officer</strong>; and contact/registration details for <strong>every agent involved in the claim</strong> (with mandatory HMRC registration for <a href=\"/gb/glossary/rd-tax-advisor\">tax advisers</a> who interact with HMRC phased in from <strong>18 May 2026</strong>)."
+    },
+    {
+      "type": "subheading",
+      "text": "7.4 Statutory Deadlines and Multi-Scenario Timeline Comparison"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under <strong>Paragraph 83E of Schedule 18 to the Finance Act 1998</strong> (as substituted by F(No. 2)A 2023 and amended by FA 2024), an R&D claim may be made, amended, or withdrawn up to <strong>(a) 2 years (24 months) from the last day of the period of account</strong> (if the period of account is not longer than 18 months), or <strong>(b) 42 months beginning with the first day of the period of account</strong> (in any other case). An officer of HMRC has statutory discretion to allow a <a href=\"/gb/faq/retrospective-rd-claim-time-limit\">late claim</a>, but this is strictly exercised in line with <strong>Statement of Practice 5 (2001) (SP 5/01)</strong>, as confirmed in <em>Bureau Workspace Ltd v Advocate General for the Commissioners of HMRC</em> (11 January 2024), where the Court of Session refused judicial review of HMRC's rejection of a late claim because both a CT return and tax computation must be submitted within normal time limits."
+    },
+    {
+      "type": "paragraph",
+      "text": "The table below compares the exact statutory compliance milestones across three representative accounting timelines."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Statutory Compliance Milestone",
+        "Scenario A: Standard 12-Month Period of Account (1 Jan 2024 – 31 Dec 2024)",
+        "Scenario B: Extended 18-Month Period of Account (1 Jan 2024 – 30 Jun 2025)",
+        "Scenario C: Shortened 9-Month Period of Account (1 Jan 2025 – 30 Sep 2025)"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "<strong>Corporation Tax Accounting Period(s)</strong>",
+            "1 Jan 2024 – 31 Dec 2024 (12 months)",
+            "<strong>AP1:</strong> 1 Jan 2024 – 31 Dec 2024 (Legacy SME/RDEC) <strong>AP2:</strong> 1 Jan 2025 – 30 Jun 2025 (Merged RDEC/ERIS)",
+            "1 Jan 2025 – 30 Sep 2025 (9 months)"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Claim Notification Window (CNF)</strong>",
+            "1 Jan 2024 to <strong>30 Jun 2025</strong> <em>(6 months after period of account)</em>",
+            "1 Jan 2024 to <strong>31 Dec 2025</strong> <em>(Single window covering both AP1 & AP2)</em>",
+            "1 Jan 2025 to <strong>31 Mar 2026</strong> <em>(Accelerated by shortened year-end)</em>"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Number of AIFs Required</strong>",
+            "<strong>One AIF</strong> <em>(Submitted on/before CT600 claim date)</em>",
+            "<strong>Two Separate AIFs</strong> <em>(One for AP1 and one for AP2)</em>",
+            "<strong>One AIF</strong> <em>(Submitted on/before CT600 claim date)</em>"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Corporation Tax Payment Due Date</strong> <em>(9m + 1 day after AP end)</em>",
+            "<strong>1 Oct 2025</strong>",
+            "<strong>AP1:</strong> 1 Oct 2025 <strong>AP2:</strong> 1 Apr 2026",
+            "<strong>1 Jul 2026</strong>"
+          ]
+        },
+        {
+          "cells": [
+            "<strong><a href=\"/gb/glossary/statutory-deadline\">Statutory CT600 Filing Deadline</a></strong>",
+            "<strong>31 Dec 2025</strong>",
+            "<strong>30 Jun 2026</strong> <em>(Both AP1 & AP2 returns due 12 months after 18m period of account)</em>",
+            "<strong>30 Sep 2026</strong>"
+          ]
+        },
+        {
+          "cells": [
+            "<strong><a href=\"/gb/faq/rd-tax-credit-claim-deadline\">Final Deadline to Make or Amend R&D Claim</a></strong>",
+            "<strong>31 Dec 2026</strong> <em>(2 years after period of account)</em>",
+            "<strong>30 Jun 2027</strong> <em>(2 years after 18m period of account for both AP1 & AP2)</em>",
+            "<strong>30 Sep 2027</strong>"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>HMRC Standard Enquiry Window Closes</strong> <em>(Assuming on-time return)</em>",
+            "<strong>31 Dec 2026</strong> <em>(12 months from actual delivery date; or from filing date for non-small groups)</em>",
+            "<strong>30 Jun 2027</strong> <em>(12 months from delivery date)</em>",
+            "<strong>30 Sep 2027</strong>"
+          ]
+        },
+        {
+          "cells": [
+            "<strong>Standard 4-Year Discovery Assessment Long-Stop</strong>",
+            "<strong>31 Dec 2028</strong> <em>(4 years from end of AP; 6 yrs careless / 20 yrs deliberate)</em>",
+            "<strong>AP1:</strong> 31 Dec 2028 <strong>AP2:</strong> 30 Jun 2029",
+            "<strong>30 Sep 2029</strong>"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "7.5 Box-by-Box Filing Mechanics on Forms CT600 and CT600L"
+    },
+    {
+      "type": "paragraph",
+      "text": "To ensure accurate alignment between the AIF, the <strong><a href=\"/gb/glossary/ct600-tax-return\">Company Tax Return (Form CT600)</a></strong>, and the <strong>Research and Development Supplementary Page (Form CT600L)</strong>, practitioners must observe two core rules. First, on Form CT600, <strong>Box 650</strong> flags an <strong>SME claimant</strong> and <strong>Box 655</strong> flags a <strong>large company claimant</strong>; an SME claiming under the <strong>Merged RDEC Scheme</strong> still ticks <strong>Box 650</strong> (because Box 650 flags the company's size rather than the scheme), while an R&D-intensive SME claiming ERIS ticks <strong>both Box 650 and Box 653</strong>. Second, <strong>Merged RDEC qualifying expenditure</strong> must be entered <strong>exclusively in Box L10 of Form CT600L</strong> and must <strong>never</strong> appear in CT600 Box 659 or Box 660, which are reserved strictly for ERIS (or legacy SME) claims."
+    },
+    {
+      "type": "paragraph",
+      "text": "The table below provides the complete box-by-box verification guide for Form CT600 and Form CT600L."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Form & Box Number",
+        "Official Box Title / Function",
+        "Applicable Scheme(s)",
+        "Exact Statutory Entry & Cross-Reconciliation Rule"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "<strong>CT600 Box 40</strong>",
+            "Repayment due for this period",
+            "Merged RDEC / ERIS",
+            "Put 'X' if claiming a net payable cash credit at Box 875 or Box 880."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600 Box 142</strong>",
+            "R&D tax credit or RDEC claimed",
+            "All R&D Schemes",
+            "Put 'X' to indicate that supplementary page CT600L is being submitted."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600 Box 475</strong>",
+            "Net Corporation Tax liability",
+            "All Schemes",
+            "Carries into CT600L Box L30 (unless pre-step Boxes L5–L9 are completed)."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600 Box 530</strong>",
+            "Research and Development credit set off",
+            "Merged RDEC / ERIS",
+            "Copied from <strong>CT600L Box L210</strong> (sum of L194 + L195 + L200 + L205 set against liabilities on this return)."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600 Box 615</strong>",
+            "RDEC surrendered to this company",
+            "Merged RDEC / Legacy RDEC",
+            "Completed by a <strong>recipient group company</strong> receiving a Step 5 or Step 2 notional tax surrender (may be brought into its Box L5)."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600 Box 650</strong>",
+            "SME R&D claimant indicator",
+            "Merged RDEC (SMEs) & ERIS",
+            "Tick 'X' if the claimant is an <strong>SME</strong>, whether claiming under ERIS or Merged RDEC."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600 Box 653</strong>",
+            "R&D intensive SME indicator",
+            "ERIS / Intensive SME",
+            "Tick 'X' if the SME is R&D intensive (can only be ticked if Box 650 is also ticked)."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600 Box 655</strong>",
+            "<a href=\"/gb/glossary/large-company\">Large company</a> R&D indicator",
+            "Merged RDEC (Large)",
+            "Tick 'X' if the claimant is a <strong>large company</strong>."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600 Box 656</strong>",
+            "Claim Notification confirmation",
+            "All Schemes",
+            "Tick 'X' to confirm that the R&D Claim Notification Form was submitted."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600 Box 657</strong>",
+            "Additional Information Form (AIF) confirmation",
+            "All Schemes",
+            "Tick 'X' to confirm that the AIF was submitted on or before the CT600 filing date."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600 Box 659</strong>",
+            "Qualifying SME / ERIS R&D expenditure",
+            "ERIS / Legacy SME only",
+            "Enter baseline 100% qualifying ERIS expenditure (must match <strong>CT600L Box L166</strong>; <strong>exclude</strong> Merged RDEC spend)."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600 Box 660</strong>",
+            "Enhanced R&D expenditure",
+            "ERIS / Legacy SME only",
+            "Enter enhanced ERIS expenditure (qualifying expenditure plus the 86% additional deduction; <strong>exclude</strong> Merged RDEC spend)."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600 Box 875</strong>",
+            "<a href=\"/gb/glossary/payable-tax-credit\">Payable Research and Development tax credit</a>",
+            "ERIS / Legacy SME",
+            "Copy net payable ERIS cash credit from <strong>CT600L Box L180</strong>."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600 Box 880</strong>",
+            "Payable R&D Expenditure Credit",
+            "Merged RDEC / Legacy RDEC",
+            "Copy net payable Step 7 Merged RDEC cash credit from <strong>CT600L Box L125</strong>."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600 Boxes 920–940</strong>",
+            "Bank Account Details",
+            "All Payable Claims",
+            "Complete bank details (subject to Box 943) if a repayment is due."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600L Boxes L5–L9</strong>",
+            "Pre-Step 1 Restriction & Group Surrender In",
+            "Merged RDEC",
+            "<strong>L5:</strong> Brought-forward Step 2 notional tax or credit surrendered by a group member; <strong>L7:</strong> Discharges this period's CT; <strong>L9:</strong> Carries net CT liability to L30."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600L Box L10</strong>",
+            "R&D expenditure on which RDEC is claimed",
+            "Merged RDEC",
+            "Enter 100% qualifying Merged Scheme expenditure (<strong>goes into L10 and nowhere else</strong>)."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600L Boxes L15–L45</strong>",
+            "Step 1: Discharge Current Period CT",
+            "Merged RDEC",
+            "<strong>L15:</strong> Gross 20% credit; <strong>L20:</strong> Brought-forward Step 3 PAYE cap excess; <strong>L25:</strong> L15 + L20; <strong>L30:</strong> CT liability from L9 or Box 475; <strong>L35:</strong> Income tax at Box 515 set against CT; <strong>L40:</strong> L30 minus L35; <strong>L45:</strong> Lower of L25 and L40 (copied to L195)."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600L Boxes L50–L65</strong>",
+            "Step 2: Notional Tax Deduction",
+            "Merged RDEC",
+            "<strong>L50:</strong> L25 minus L45; <strong>L55:</strong> Notional tax on L15 (at <strong>19%</strong> small profits rate or <strong>25%</strong> main rate); <strong>L60:</strong> L15 minus L55; <strong>L62:</strong> L15 minus L40; <strong>L65:</strong> Step 2 restriction carried forward (or surrendered at L135/L155)."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600L Boxes L70–L80, L145</strong>",
+            "Step 3: PAYE and NIC Cap",
+            "Merged RDEC",
+            "<strong>L71 & L71A:</strong> Tick L71 and complete L71A if exempt under the IP exemption (connected spend &lt;=15% of L10 + L166); <strong>L72–L73A:</strong> Leave blank if dual ERIS/Merged claim; <strong>L75:</strong> Cap (£20,000 + 300% PAYE/NIC, reduced by L170 if dual claim); <strong>L80 & L145:</strong> Excess over cap carried forward to next year's Box L20."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600L Boxes L90–L115</strong>",
+            "Steps 4, 5 & 6: Other CT, Group Surrender & HMRC Debts",
+            "Merged RDEC",
+            "<strong>L90 (Step 4):</strong> Other period CT; <strong>L100 & L160 (Step 5):</strong> Surrendered to group; <strong>L110 & L115 (Step 6):</strong> Liabilities on this return (to L200) and PAYE/VAT debts."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600L Boxes L123–L125</strong>",
+            "Step 7: Going Concern & Payable RDEC",
+            "Merged RDEC",
+            "<strong>L123:</strong> Removes amounts not payable under going concern rules; <strong>L125:</strong> Final net payable Merged RDEC (copied to <strong>CT600 Box 880</strong>)."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>CT600L Boxes L166–L190</strong>",
+            "ERIS Section (Chapter 2)",
+            "ERIS",
+            "<strong>L166:</strong> Matches CT600 Box 659; <strong>L167–L169A:</strong> IP exemption (L167A &lt;=15%) or PAYE/NIC figures (used for shared L75 cap if dual claim); <strong>L170:</strong> 14.5% ERIS credit; <strong>L175:</strong> Set-off (to L205); <strong>L180:</strong> Net payable ERIS credit (copied to <strong>CT600 Box 875</strong>); <strong>L185–L190:</strong> Dead for periods starting on/after 1 April 2024."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "7.6 HMRC Advance Assurance and the Senior Accounting Officer (SAO) Regime"
+    },
+    {
+      "type": "paragraph",
+      "text": "SMEs may apply for HMRC's <strong><a href=\"/gb/glossary/advance-assurance\">Advance Assurance</a></strong> service to confirm their R&D claim will be accepted. In addition, under HMRC's <strong><a href=\"/gb/faq/hmrc-rd-advance-assurance-application\">Targeted Advance Assurance Pilot</a></strong> launched on <strong>18 May 2026</strong> for 12 months, eligible SMEs can make up to two applications on four specific areas—including pre-confirming eligibility for the <strong>section 1112E PAYE cap IP exemption</strong>—with HMRC aiming to decide within <strong>40 calendar days</strong>."
+    },
+    {
+      "type": "paragraph",
+      "text": "For large companies and UK corporate groups that have a relevant <strong>turnover of more than £200 million</strong> OR a relevant <strong>balance sheet total (aggregated across UK group companies) of more than £2 billion</strong> for the preceding financial year, <strong>Schedule 46 to the Finance Act 2009</strong> imposes personal statutory duties on the company's <strong>Senior Accounting Officer (SAO)</strong> to maintain appropriate tax accounting arrangements and provide an annual certificate to HMRC; if the SAO fails to comply with the requirements of Schedule 46, they are personally liable to a fixed penalty of <strong>£5,000</strong> for each financial year in which a failure occurs."
+    },
+    {
+      "type": "heading",
+      "text": "8. HMRC Enquiries, Discovery Assessments, Penalties, and Landmark UK Case Law Precedents"
+    },
+    {
+      "type": "subheading",
+      "text": "8.1 HMRC Enquiry, Closure Notice, Discovery, and Penalty Procedures"
+    },
+    {
+      "type": "paragraph",
+      "text": "The statutory framework governing enquiries, discovery assessments, appeals, and penalties is set out in <strong>Schedule 18 to the Finance Act 1998</strong>, the <strong>Taxes Management Act 1970 (TMA 1970)</strong>, and <strong>Schedule 24 to the Finance Act 2007</strong>:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<strong>Notice of Enquiry:</strong> HMRC may <a href=\"/gb/glossary/hmrc-enquiry-investigation\">open an enquiry</a> within <strong>12 months</strong> from the day the return is delivered (if filed on time by a small company/group). For a company in a group that is not a small group, the 12-month window runs from the <em>statutory filing date</em> rather than the actual delivery date. For late returns or amended returns, the enquiry window extends to the first quarter-day (<strong>31 January, 30 April, 31 July, or 31 October</strong>) following the first anniversary of delivery or amendment (restricted for an amendment to the amendment itself and what it affects). HMRC issuing payment for a claim does <em>not</em> close the enquiry window, while <strong>section 1112H of CTA 2009</strong> suspends payouts during an open enquiry. Under the going concern rules in <strong>Chapter 8 of Part 13 of CTA 2009</strong>, a payable credit requires that the company's latest published accounts were prepared on a <strong>going concern basis</strong>, though where accounts were not prepared on a going concern basis <em>solely</em> by reason of a <strong>relevant group transfer</strong> to another group member, they are treated as prepared on a going concern basis.",
+        "<strong>Closure Notices, Statutory Review, and the 30-Day Appeal Limit:</strong> An enquiry ends when HMRC issues a <strong><a href=\"/gb/glossary/closure-notice\">Closure Notice</a></strong>. The company has <strong>30 days</strong> from the date of the Closure Notice to appeal in writing. If HMRC offers a statutory review, the company must accept the review offer (which HMRC takes <strong>45 days</strong> to complete) or notify the appeal to the First-tier Tribunal within <strong>30 days</strong>, failing which the dispute is treated as settled in line with HMRC's view unless a reasonable excuse is established under the four-step framework in <strong><em>Perrin v HMRC</em></strong> or the Tribunal grants permission to notify a late appeal applying the three-stage test in <strong><em>Martland v HMRC</em></strong>.",
+        "<strong>Discovery Assessments:</strong> After the 12-month enquiry window closes, HMRC can reopen a period or recover an overpaid R&D credit via a <strong>Discovery Assessment</strong> within <strong>4 years</strong> from the end of the accounting period (extended to <strong>6 years</strong> for carelessness or <strong>20 years</strong> for deliberate conduct), with a <strong>30-day appeal limit</strong>. HMRC is barred from making a discovery assessment unless the tax loss was brought about carelessly/deliberately or an HMRC officer could not reasonably have been expected to be aware of the insufficiency from the information made available before the enquiry window closed (the <strong><em>Realbuzz</em></strong> defence), or if the return was filed in accordance with the <strong>practice generally prevailing (PGP)</strong> at the time (<em>Stage One Creative Services</em>).",
+        "<strong>Burden of Proof and Schedule 24 FA 2007 Penalties:</strong> The burden of proof on the underlying R&D claim rests on the <strong>taxpayer company</strong> (<em>AHK Recruitment</em>), though <em>Get Onbord</em> clarified that the evidential burden shifts depending on which party provides the strongest base of evidence. Conversely, the burden of proof on <strong>penalties under Schedule 24 to FA 2007</strong> rests on <strong>HMRC</strong>. Under <strong><em>David Collis v HMRC</em></strong>, <strong><em>Atkinson v HMRC</em></strong>, <strong><em>Clynes v HMRC</em></strong>, and <strong><em>H & H Contract Scaffolding Ltd v HMRC</em></strong>, disallowance of an R&D claim does not automatically imply carelessness where the taxpayer took prudent and reasonable care (notwithstanding the rules on agent default). Under the Supreme Court ruling in <strong><em>HMRC v Tooth</em></strong> and <strong><em>Auxilium Project Management Ltd v HMRC</em></strong>, \"deliberate inaccuracy\" is a subjective test requiring conscious knowledge and intention, and <strong>Schedule 24 to FA 2007</strong> allows HMRC to allocate deliberate company penalties personally to a director (up to 100% of the penalty total)."
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "8.2 Comprehensive Thematic Analysis and Master Register of 26 Key UK R&D Tribunal and Court Precedents (2005–2025)"
+    },
+    {
+      "type": "paragraph",
+      "text": "UK judicial precedents on R&D tax relief establish clear legal principles across six operational areas:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>Strict Statutory Construction and Project Identification (<em>BE Studios</em>, <em>Gripple</em>):</strong> In <em>BE Studios Ltd v Smith & Williamson Ltd</em> (2005), the High Court established that claims require proper <a href=\"/gb/faq/rd-claim-record-keeping-documentation\">project documentation</a>, consultation with active workers, and adherence to the DTI/DSIT Guidelines. In <em>Gripple Ltd v HMRC</em> (2010), Mr Justice Henderson confirmed strict judicial construction of the R&D statutory provisions, holding that payments to an associated company for R&D work carried out by a director of both companies could not be treated as the claimant's staffing costs.",
+        "<strong>Subsidised Expenditure and Contracted-Out R&D under Commercial Contracts (<em>Quinn</em>, <em>Collins Construction</em>, <em>Stage One Creative Services</em>):</strong> In <em>Quinn (London) Ltd v HMRC</em> (2021), <em>Collins Construction Ltd v HMRC</em> (21 October 2024), and <em>Stage One Creative Services Ltd v HMRC</em> (25 November 2024), the First-tier Tribunal rejected HMRC's argument that customer payments under commercial contracts constituted \"<a href=\"/gb/glossary/subsidised-expenditure\">subsidised expenditure</a>\" under the former subsidised expenditure rules, holding that there must be a \"clear and direct link\" between the third-party payment and the R&D expenditure itself. In <em>Collins Construction</em> and <em>Stage One</em>, the Tribunal also held that the R&D was not \"contracted out\" under the former SME rules because the SMEs retained autonomy over the R&D, owned the IP, and bore the financial risk. <a href=\"/gb/glossary/hm-revenue-and-customs-hmrc\">HMRC</a> did not appeal <em>Stage One</em> or <em>Collins Construction</em> and updated its guidance in early 2025 to reflect both judgments.",
+        "<strong>Competent Professional Evidence and Software/Technical Eligibility (<em>Get Onbord</em>, <em>Flame Tree Publishing</em>, <em>Tills Plus</em>, <em>AHK Recruitment</em>, <em>Hadee Engineering</em>, <em>Grazer Learning</em>, <em>Teksolutions</em>, <em>M&C Educational</em>):</strong> In <em>Get Onbord Ltd (in liquidation) v HMRC</em> (9 July 2024), the Tribunal allowed a <a href=\"/gb/faq/software-development-rd-tax-credits\">software R&D claim</a> where competent professional evidence proved system uncertainty under the Guidelines and HMRC adduced no rebuttal evidence. Conversely, in <em>Flame Tree Publishing Ltd v HMRC</em>, <em>Tills Plus Ltd v HMRC</em>, <em>AHK Recruitment Ltd v HMRC</em>, <em>Hadee Engineering Co Ltd v HMRC</em>, <em>Grazer Learning Ltd v HMRC</em>, <em>Teksolutions-Inc Ltd v HMRC</em>, and <em>M&C Educational Training Services Ltd v HMRC</em>, claims were wholly or largely dismissed for lack of credible evidence, from a competent professional, of a qualifying advance in a recognised scientific or technological field.",
+        "<strong>Carrying on a Trade and Anti-Avoidance (<em>Strictly Money</em>, <em>L.R. R&D LLP</em>):</strong> In <em>Strictly Money Ltd v HMRC</em> (20 September 2024), the Tribunal upheld HMRC's rejection of a claim for a £297,000 cash credit because, although the company carried on a sideline consulting trade, the expenditure on its proposed technology business was not incurred for the purposes of that trade. In <em>L.R. R&D LLP v HMRC</em> (28 February 2025), the Tribunal upheld HMRC's disallowance of £14.7m in partnership losses (2014–15 to 2016–17), holding that the LLP was not trading because the arrangements were a tax avoidance scheme not carried on \"with a view to profit\".",
+        "<strong>Going Concern and Payment Conditions (<em>MW High Tech Projects</em>, <em>Megablue Technologies</em>, <em>Get Onbord</em>, <em>Gas Recovery</em>, <em>Tills Plus</em>):</strong> In <em>MW High Tech Projects UK Ltd v HMRC</em> (5 December 2023) and <em>Megablue Technologies Ltd v HMRC</em> (December 2021), claims failed the mandatory going concern / liquidation rules (though in <em>Get Onbord</em> the going concern rule could not be used to reverse credits already applied to PAYE liabilities). In <em>Gas Recovery and Recycle Ltd v HMRC</em> (September 2016), £1.1m in unpaid subcontractor costs was disallowed because expenditure must be paid before the claim is filed, while <em>Tills Plus</em> confirmed that indirect payments can satisfy the \"paid\" requirement if evidenced.",
+        "<strong>Discovery Assessments, Service of Notices, and AI Transparency (<em>Realbuzz Group</em>, <em>Assembly Global Networks</em>, <em>Soapbox Communications</em>, <em>Thomas Elsbury v ICO</em>):</strong> <em>Realbuzz Group Ltd v HMRC</em> (1 May 2025) confirmed the statutory protection against discovery assessments where sufficient information was made available to HMRC before the enquiry window closed. <em>Assembly Global Networks Ltd v HMRC</em> (3 April 2024) and <em>Soapbox Communications Ltd v HMRC</em> (April 2021) confirmed valid service of enquiry notices at the registered office under the Interpretation Act. <em>Thomas Elsbury v The Information Commissioner</em> (2 August 2025) overturned the ICO's decision upholding HMRC's refusal to confirm or deny its use of AI in R&D compliance processes."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The table below provides a chronological register of 26 key UK R&D tax relief tribunal and court decisions."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "#",
+        "Case Name",
+        "Decision Date",
+        "Court / Tribunal",
+        "Core Legal & Technical Issue",
+        "Judicial Holding & Audit Precedent"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "<strong>1</strong>",
+            "<em>M&C Educational Training Services Ltd</em>",
+            "4 Dec 2025",
+            "FTT (Tax)",
+            "Whether creating an e-learning platform and training materials in metallurgy qualified as R&D.",
+            "<strong>Appeal Dismissed:</strong> The advance claimed was in the field of education rather than the scientific field of metallurgy."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>2</strong>",
+            "<em>Thomas Elsbury v The Information Commissioner</em>",
+            "2 Aug 2025",
+            "FTT (GRC)",
+            "FOI request regarding HMRC's use of AI in R&D compliance processes.",
+            "<strong>Appeal Allowed:</strong> Overturned the ICO's decision, siding against HMRC's refusal to confirm or deny AI usage."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>3</strong>",
+            "<em>Realbuzz Group Ltd v HMRC</em>",
+            "1 May 2025",
+            "FTT (Tax)",
+            "Whether HMRC could use discovery powers to reopen an earlier R&D claim after the enquiry window closed.",
+            "<strong>Appeal Allowed:</strong> Discovery assessment barred because the information made available to HMRC before the enquiry window closed was sufficient."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>4</strong>",
+            "<em>L.R. R&D LLP v HMRC</em>",
+            "28 Feb 2025",
+            "FTT (Tax)",
+            "Disallowance of £14.7m in partnership losses (2014–15 to 2016–17) claimed with R&D relief; genuine trade vs. tax avoidance.",
+            "<strong>Appeal Dismissed:</strong> The LLP was not trading; the arrangements were a tax avoidance scheme not carried on with a view to profit."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>5</strong>",
+            "<em>Assembly Global Networks Ltd v HMRC</em>",
+            "3 Apr 2024 / 16 Dec 2024",
+            "FTT & Upper Tribunal",
+            "Whether an enquiry letter sent to the registered office was properly served despite alleged postal disruption.",
+            "<strong>Preliminary Issue Decided for HMRC:</strong> The deeming provision of the Interpretation Act applied and non-receipt was not proven; the company then applied to the <a href=\"/gb/glossary/upper-tribunal-ut\">Upper Tribunal</a> for permission to appeal."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>6</strong>",
+            "<em>Stage One Creative Services Ltd (SOCS) v HMRC</em>",
+            "25 Nov 2024",
+            "FTT (Tax)",
+            "Whether customer-funded projects were \"subsidised\" or \"contracted out\", and validity of discovery assessments.",
+            "<strong>Appeal Allowed:</strong> R&D is not subsidised without a clear and direct link; SOCS owned IP and controlled R&D so not contracted out; discovery failed because the returns followed the practice generally prevailing at the time."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>7</strong>",
+            "<em>Collins Construction Ltd v HMRC</em>",
+            "21 Oct 2024",
+            "FTT (Tax)",
+            "Whether project expenditures were disallowed as \"subsidised expenditure\" or \"contracted out\" activities.",
+            "<strong>Appeal Allowed:</strong> Following <em>Quinn</em>, standard commercial payments are not a subsidy, and R&D undertaken in response to unforeseen technical challenges was not contracted out."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>8</strong>",
+            "<em>Strictly Money Ltd v HMRC</em>",
+            "20 Sep 2024",
+            "FTT (Tax)",
+            "Rejection of a £297,000 R&D tax credit claim based on whether the company was \"carrying on a trade\" and whether subcontractor spend was incurred for that trade.",
+            "<strong>Appeal Dismissed:</strong> The company carried on a sideline consulting trade, but the expenditure on its proposed technology business was not incurred for the purposes of that trade."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>9</strong>",
+            "<em>Tills Plus Ltd v HMRC</em>",
+            "11 Jul 2024",
+            "FTT (Tax)",
+            "Whether indirect payments met the \"paid\" requirement and whether the work achieved scientific or technological advancement.",
+            "<strong>Appeal Dismissed:</strong> Indirect payments can satisfy the \"paid\" requirement, but the company failed to prove scientific or technological advancement due to inconsistent, unreliable evidence."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>10</strong>",
+            "<em>Get Onbord Ltd (in liquidation) v HMRC</em>",
+            "9 Jul 2024",
+            "FTT (Tax)",
+            "Tax credit entitlement in liquidation (where credit was already applied to PAYE) and shifting evidential burden on software R&D.",
+            "<strong>Appeal Allowed:</strong> Going concern argument could not reverse credits already applied to liabilities; software project resolved genuine system uncertainty and taxpayer's evidence prevailed where HMRC offered none."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>11</strong>",
+            "<em>Flame Tree Publishing Ltd v HMRC</em>",
+            "25 Apr 2024",
+            "FTT (Tax)",
+            "Compliance with qualifying tests under BEIS/DSIT Guidelines and definition of a \"competent professional\".",
+            "<strong>Appeal Dismissed:</strong> Formulated the definition of a \"competent professional\"; company failed to provide competent professional evidence or detail specific activities resolving uncertainties."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>12</strong>",
+            "<em>H & H Contract Scaffolding Ltd v HMRC</em>",
+            "16 Feb 2024",
+            "FTT (Tax)",
+            "Whether a taxpayer whose R&D claim is found not to qualify is automatically careless and liable to penalties.",
+            "<strong>Appeal Allowed on Penalties:</strong> Non-qualification does not automatically imply carelessness; the company had taken reasonable care to avoid an inaccuracy penalty."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>13</strong>",
+            "<em>Bureau Workspace Ltd v Advocate General for the Commissioners of HMRC</em>",
+            "11 Jan 2024",
+            "Court of Session (Outer House)",
+            "Validity of a late R&D claim outside the 2-year window under Statement of Practice SP 5/01.",
+            "<strong>Petition Refused:</strong> Taxpayers must submit both a CT return and computation within normal time limits to make a complete and correct claim."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>14</strong>",
+            "<em>MW High Tech Projects UK Ltd v HMRC</em>",
+            "5 Dec 2023",
+            "FTT (Tax)",
+            "Rejection of a £1.9m RDEC claim because the latest published accounts were not prepared on a \"going concern\" basis.",
+            "<strong>Appeal Dismissed:</strong> Published accounts at the time of the amendment deadline failed to meet the mandatory going concern condition."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>15</strong>",
+            "<em>Megablue Technologies Ltd v HMRC</em>",
+            "Dec 2021",
+            "FTT (Tax)",
+            "Refusal to pay an R&D tax credit due to liquidation; whether FTT could consider if HMRC acted unfairly/unreasonably by delaying payment.",
+            "<strong>Appeal Dismissed:</strong> HMRC acted in accordance with legislation, and the Tribunal has no power to consider whether HMRC acted unfairly or unreasonably."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>16</strong>",
+            "<em>Grazer Learning Ltd v HMRC</em>",
+            "Sep 2021",
+            "FTT (Tax)",
+            "Sufficiency of evidence for R&D software work led by an individual who was not a competent professional in software engineering.",
+            "<strong>Appeal Dismissed:</strong> Late-filed evidence was inadmissible, and the director leading the project was not a competent professional in software engineering."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>17</strong>",
+            "<em>DNAE Group Holdings Ltd v HMRC</em>",
+            "Jul 2021",
+            "FTT (Tax)",
+            "Qualification as an SME when over 25% of shares are held by a large corporate entity.",
+            "<strong>Appeal Allowed:</strong> Because the large company shareholding was held by a venture capital company, DNAE met the definition of an autonomous SME."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>18</strong>",
+            "<em>Soapbox Communications Ltd v HMRC</em>",
+            "Apr 2021",
+            "FTT (Tax)",
+            "Validity of enquiry and closure notices removing R&D relief when the notice address included a \"c/o\" line.",
+            "<strong>Appeal Dismissed:</strong> Inclusion of \"c/o\" in the address did not prevent proper service at the company's registered office."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>19</strong>",
+            "<em>Quinn (London) Ltd v HMRC</em>",
+            "Jun 2020 / Oct 2021",
+            "FTT (Tax)",
+            "Interpretation of \"<a href=\"/gb/faq/subsidised-project-rd-claim\">subsidised expenditure</a>\" regarding commercial fixed-price customer contracts.",
+            "<strong>Appeal Allowed:</strong> Standard commercial customer payments do not constitute a subsidy absent a clear and direct link to the R&D expenditure."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>20</strong>",
+            "<em>AHK Recruitment Ltd v HMRC</em>",
+            "2020",
+            "FTT (Tax)",
+            "Evidentiary requirement and burden of proof to show software was materially different or appreciably improved over existing solutions.",
+            "<strong>Appeal Dismissed:</strong> Burden is on the claimant; there was no evidence from a competent professional in software development demonstrating qualifying R&D."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>21</strong>",
+            "<em>Hadee Engineering Co Ltd v HMRC</em>",
+            "Oct 2020 / Mar 2022",
+            "FTT & Upper Tribunal",
+            "Removal of R&D tax relief claims for enhanced expenditure following enquiry.",
+            "<strong>Appeal Allowed in Part; Upper Tribunal Appeal Dismissed:</strong> The company failed to provide sufficient documentary evidence for most of its projects."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>22</strong>",
+            "<em>Teksolutions-Inc Ltd v HMRC</em>",
+            "Sep 2019",
+            "FTT (Tax)",
+            "Reduction of tax losses to nil and imposition of penalties due to lack of documentation for claimed R&D expenditure.",
+            "<strong>Appeal Dismissed:</strong> Lack of credible documentary evidence to support the claimed expenditure; inaccuracy penalties upheld."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>23</strong>",
+            "<em>Gas Recovery and Recycle Ltd v HMRC</em>",
+            "Sep 2016",
+            "FTT (Tax)",
+            "Inclusion of £1.1m in subcontractor costs in an R&D claim before actual payment was made.",
+            "<strong>Appeal Dismissed:</strong> Anticipatory claims are not permitted; claims must strictly only contain expenditure meeting the \"paid\" requirements by the filing date."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>24</strong>",
+            "<em>Pyreos Ltd v HMRC</em>",
+            "Dec 2014",
+            "FTT (Tax)",
+            "SME status qualification when over 25% of company shares are held by a large corporate group.",
+            "<strong>Appeal Allowed:</strong> Pyreos qualified as an autonomous SME because the shareholding was held by a venture capital company."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>25</strong>",
+            "<em>Gripple Ltd v HMRC</em>",
+            "Jun 2010",
+            "High Court",
+            "Whether payments made to an associated company for R&D work by a director of both companies could be included as eligible \"staffing costs\".",
+            "<strong>Appeal Dismissed:</strong> Confirmed strict judicial construction of R&D provisions (Henderson J); the payments were not the claimant's staffing costs."
+          ]
+        },
+        {
+          "cells": [
+            "<strong>26</strong>",
+            "<em>BE Studios Ltd v Smith & Williamson Ltd</em>",
+            "Dec 2005",
+            "High Court",
+            "Civil case establishing the correct approach for identifying and quantifying qualifying R&D activities under DTI/BEIS Guidelines.",
+            "<strong>Claim Dismissed:</strong> Found no evidence of qualifying R&D within the Guidelines; established that claims require proper project documentation and consultation with active workers."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "9. Audit Verification Checklist for UK R&D Tax Compliance and M&A Due Diligence"
+    },
+    {
+      "type": "paragraph",
+      "text": "When auditing a UK company's R&D tax credit filings—whether in preparation for an <a href=\"/gb/faq/hmrc-rd-compliance-enquiry-process\">HMRC enquiry</a> or during M&A tax due diligence—auditors and tax directors should verify ten mandatory statutory checkpoints in one folder per claimed accounting period:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "<strong>Claim Notification Verification:</strong> Confirm either that the full R&D claim was filed within 6 months of the end of the period of account, that a timely CNF receipt was obtained within that 6-month window, or that a valid R&D claim was made in the preceding 3 years <em>excluding</em> any post-1 April 2023 amendment for a pre-1 April 2023 accounting period.",
+        "<strong>Additional Information Form (AIF) Timestamp & Reconciliation:</strong> Verify that the AIF was submitted before or on the same day as (and strictly prior to) the CT600, that the project count satisfies the project description quota (1–3 projects = 100%; 4+ projects = at least 3 projects and &gt;=50% spend, up to the 10 largest), that every agent and the senior internal R&D contact are named, and that the AIF figures reconcile with the CT600, CT600L, and statutory accounts.",
+        "<strong>Competent Professional & Technical Narrative Substantiation:</strong> Verify that the <a href=\"/gb/glossary/technical-narrative\">technical narratives</a> and named competent professionals behind them establish the field of science or technology, the baseline knowledge, the advance in overall capability, and the non-deducible uncertainties, backed by contemporaneous records rather than retrospective marketing descriptions.",
+        "<strong>Contracted-Out R&D & Customer Contract Review:</strong> Review customer and supplier contracts to verify which party intended or contemplated R&D of that sort when entering into the contract, or whether the customer is an \"irrelievable client\" (an ineligible company or a person not acting in the course of a trade, profession, or vocation within the charge to UK tax).",
+        "<strong>Overseas Contractor & EPW Territorial Audit:</strong> For accounting periods beginning on or after 1 April 2024, confirm that all claimed contractor R&D was undertaken in the UK and all EPW earnings were subject to UK PAYE and Class 1 NICs, or document the evidence proving all three statutory conditions (necessary conditions absent in the UK, present overseas, and wholly unreasonable to replicate, excluding cost or worker availability)—or verify NI ERIS <em>de minimis</em> compliance.",
+        "<strong>Payment Condition Verification:</strong> Trace all cost workings to payroll and general ledgers to confirm that every claimed item was physically <strong>paid before the making of the claim</strong> (and within 9 months of the balance sheet date for unpaid staff remuneration).",
+        "<strong>Data, Cloud, and Consumable Exclusions:</strong> Confirm that no data licence or cloud computing costs attributable to Qualifying Indirect Activities or carrying resale/third-party sharing rights have been included, and that all consumables built into products or prototypes sold in the ordinary course of business have been excluded.",
+        "<strong>ERIS 30% Intensity & SME Aggregation Audit:</strong> Where ERIS is claimed, verify the SME headcount (&lt;500) and financial (&lt;=€100m turnover or &lt;=€86m balance sheet) thresholds across all partner/linked enterprises (including the SME transition rules), and audit the 30% intensity calculation across all worldwide connected companies (excluding connected-party payments and amortisation add-backs from the denominator, or confirming eligibility under the one-year grace period).",
+        "<strong>PAYE/NIC Cap and IP Exemption Working:</strong> Audit the £20,000 + 300% PAYE/NIC cap calculation (including pro-rata reductions for short periods, connected-party adjustments, and any restricted amount carried forward at Box L145/L20), or verify both conditions for the IP exemption (employees wholly or mainly creating/managing relevant IP, and connected EPW + connected contractor spend &lt;=15% of qualifying expenditure).",
+        "<strong>Going Concern & Discovery Protection:</strong> Confirm that the company's latest published accounts were prepared on a going concern basis (or met the relevant group transfer rule), and retain all supporting R&D reports and HMRC correspondence to secure protection against out-of-time discovery assessments, as in <em>Realbuzz Group Ltd v HMRC</em>."
+      ]
+    }
+  ]
+}
