@@ -71,12 +71,18 @@ for (const r0 of rows) {
     continue;
   }
   if (duplicates.has(r.line)) continue; // handled after the loop
-  // an address that was renamed or merged (scripts/rename-case.mjs, --duplicate) is not created again
+  // an address that was renamed (scripts/rename-case.mjs) is read as the new one, so the old page is never created again; one that
+  // was merged into another row's page (--duplicate) is not imported at all
   const histPath = path.join(ROOT, "content", "slug-history.json");
   const movedTo = fs.existsSync(histPath) ? JSON.parse(fs.readFileSync(histPath, "utf8")).countryRenames?.[r.address] : undefined;
   if (movedTo) {
-    result.held.push({ line: r.line, title: r.title, reason: `the address ${r.address} was changed to ${movedTo}: put the new address in the sheet` });
-    continue;
+    if (rows.some((x) => x.line !== r.line && x.address === movedTo)) {
+      result.held.push({ line: r.line, title: r.title, reason: `the address ${r.address} was merged into ${movedTo}, which is another row` });
+      continue;
+    }
+    flag(r, "address changed", `the sheet still says ${r.address}; the case is at ${movedTo}`);
+    r.address = movedTo;
+    r.slug = movedTo.split("/").pop();
   }
   if (r.problems.length) {
     result.held.push({ line: r.line, title: r.title, reason: r.problems.join("; ") });
@@ -152,7 +158,15 @@ for (const r0 of rows) {
   if (r.title) set.title = r.title;
   if (r.keyPhrase) set.keyPhrase = r.keyPhrase;
   if (r.description) set.metaDescription = r.description;
-  const changes = Object.entries(set).filter(([k, v]) => cur[k] !== v).map(([k, v]) => ({ field: k, from: cur[k] ?? null, to: v }));
+  // content/case-overrides.json: a field the owner confirmed against the sheet stays as confirmed, whatever the sheet still says
+  const pinnedFile = path.join(ROOT, "content", "case-overrides.json");
+  const pinned = fs.existsSync(pinnedFile) ? (JSON.parse(fs.readFileSync(pinnedFile, "utf8")).cases ?? {})[r.slug] : undefined;
+  for (const [field, value] of Object.entries(pinned ?? {})) {
+    if (field === "reason") continue;
+    if (set[field] !== undefined && set[field] !== value) flag(r, "confirmed value kept", `${field}: the sheet says ${set[field]}, the confirmed value is ${value}`);
+    set[field] = value;
+  }
+  const changes =Object.entries(set).filter(([k, v]) => cur[k] !== v).map(([k, v]) => ({ field: k, from: cur[k] ?? null, to: v }));
   // the text of the page against its document, converted by the importer's pipeline: a page can be older than its (corrected) document
   const { blocks, capsule } = convertDoc(doc);
   dedupeExternalLinks(blocks);
