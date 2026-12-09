@@ -38,6 +38,13 @@ export function Footer() {
         <p className="mt-4 text-xs text-slate-600">
           &copy; {new Date().getFullYear()} Swanson Reed. All rights reserved.{" "}
           <SiteLink
+            href="/partners"
+            className="underline underline-offset-2 hover:text-slate-900"
+          >
+            Partners
+          </SiteLink>{" "}
+          &middot;{" "}
+          <SiteLink
             href="/copyright"
             className="underline underline-offset-2 hover:text-slate-900"
           >

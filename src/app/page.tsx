@@ -1,3 +1,4 @@
+import { PartnerCarousel } from "@/components/PartnerCarousel";
 import { SiteLink } from "@/components/SiteLink";
 import { usStateJurisdictions, usFederalJurisdiction } from "@/data/jurisdictions";
 import { publishedCountries } from "@/data/published-countries";
@@ -93,6 +94,8 @@ export default function Home() {
           </SiteLink>
         </div>
       </section>
+
+      <PartnerCarousel />
     </div>
   );
 }

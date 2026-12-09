@@ -3,6 +3,7 @@
 //   - the Zendesk widget script is in the <head> of every page, once, with the key of src/lib/site-config.ts
 //   - the three list pages (/us/glossary, /us/faq, /us/legislation) exist, are indexable, have their own canonical, are in the
 //     sitemap, and link to every page of their type; the footer of every page links to them
+//   - the partners page, the Swanson Reed page and the partner logo strip (home, About) are complete
 //   - every published case is on its list page, on the search page and in the sitemap
 //   - every glossary, FAQ, legislation and case page starts with the Back button (a plain link to its list page)
 //   - every link inside the content of those pages opens in a new tab (target="_blank" rel="noopener", never noreferrer);
@@ -175,6 +176,47 @@ for (const f of walk(OUT)) {
   }
   for (const m of menu.matchAll(/<option value="\/([a-z]{2})"/g)) if (!withContent.has(m[1])) bad(`country menu: ${m[1]} is offered but has nothing published`);
   console.log(`countries with published content: ${[...withContent].sort().join(", ")}: checked in the menu, header, footer and home page.`);
+}
+
+// The partners page lists Swanson Reed and every partner of src/data/partners.ts, each with its logo (a file that exists
+// under a versioned folder, /brand/partners/vN/) and its link; the Swanson Reed page lists its country sites; the logo
+// strip on the home and About pages shows the same logos; the header and footer link to the partners page.
+{
+  const data = fs.readFileSync(path.join(ROOT, "src", "data", "partners.ts"), "utf8");
+  const slugs = [...data.matchAll(/^\s{4}slug: "([^"]+)"/gm)].map((m) => m[1]);
+  const srcs = [...data.matchAll(/src: `\$\{V\}\/([^`]+)`/g)].map((m) => m[1]);
+  const V = (data.match(/const V = "([^"]+)"/) || [])[1] ?? "";
+  if (!/^\/brand\/partners\/v\d+$/.test(V)) bad(`partners: the logo folder ${V} is not a versioned folder (/brand/partners/vN)`);
+  for (const s of srcs) if (!fs.existsSync(path.join(OUT, V, s))) bad(`partners: the logo ${V}/${s} is not in the build`);
+  const page = fs.existsSync(path.join(OUT, "partners.html")) ? read("partners.html") : "";
+  if (!page) bad("/partners: the page does not exist");
+  const listed = [...page.matchAll(/data-partner="([^"]+)"/g)].map((m) => m[1]);
+  if (listed.join() !== slugs.join()) bad(`/partners: lists ${listed.length} partner(s), the data has ${slugs.length} (or the order differs)`);
+  if (slugs[0] !== "swanson-reed") bad("/partners: Swanson Reed is not first");
+  const imgs = [...page.matchAll(/<li[^>]*data-partner="[^"]+"[\s\S]*?<img[^>]*src="([^"]+)"/g)].map((m) => m[1]);
+  if (imgs.length !== slugs.length) bad(`/partners: ${imgs.length} logo(s) for ${slugs.length} partner(s)`);
+  const sr = fs.existsSync(path.join(OUT, "partners", "swanson-reed.html")) ? read("partners/swanson-reed.html") : "";
+  if (!sr) bad("/partners/swanson-reed: the page does not exist");
+  const sites = fs.readFileSync(path.join(ROOT, "src", "data", "swanson-reed-sites.ts"), "utf8");
+  const hrefs = [...sites.matchAll(/href: "([^"]+)"/g)].map((m) => m[1]);
+  for (const h of hrefs) if (!sr.includes(`href="${h}"`)) bad(`/partners/swanson-reed: does not link to ${h}`);
+  for (const [addr, file] of [["/partners", "partners.html"], ["/partners/swanson-reed", "partners/swanson-reed.html"]]) {
+    const html = read(file);
+    if (/<meta name="robots" content="[^"]*noindex/.test(html)) bad(`${addr}: noindex`);
+    if (!html.includes(`<link rel="canonical" href="${SITE}${addr}"`)) bad(`${addr}: the canonical link is not its own address`);
+    if (!sitemap.includes(`<loc>${SITE}${addr}</loc>`)) bad(`${addr}: not in the sitemap`);
+  }
+  for (const [addr, file] of [["/", "index.html"], ["/about", "about.html"]]) {
+    const html = read(file);
+    const strip = (html.match(/<section[^>]*data-partner-carousel[\s\S]*?<\/section>/) || [""])[0];
+    const shown = [...strip.matchAll(/<img[^>]*alt="([^"]+)"/g)].length;
+    if (shown !== slugs.length) bad(`${addr}: the partner logo strip shows ${shown} named logo(s), the data has ${slugs.length}`);
+    if (!html.includes(`href="${SITE}/partners"`)) bad(`${addr}: no link to the partners page`);
+  }
+  const home = read("index.html");
+  if (!/<header[\s\S]*?href="https:\/\/rdtaxcases\.com\/partners"[\s\S]*?<\/header>/.test(home)) bad("header: no link to the partners page");
+  if (!/<footer[\s\S]*?href="https:\/\/rdtaxcases\.com\/partners"[\s\S]*?<\/footer>/.test(home)) bad("footer: no link to the partners page");
+  console.log(`partners: ${listed.length} on /partners (Swanson Reed first), ${srcs.length} logo file(s) under ${V}, ${hrefs.length} Swanson Reed site(s), logo strip on / and /about.`);
 }
 
 // list pages

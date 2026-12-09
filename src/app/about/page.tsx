@@ -1,3 +1,5 @@
+import { PartnerCarousel } from "@/components/PartnerCarousel";
+
 export const metadata = {
   alternates: { canonical: "/about" },
   title: "About | RDTAXCASES.com",
@@ -53,6 +55,8 @@ export default function AboutPage() {
           </p>
         </div>
       </section>
+
+      <PartnerCarousel />
     </div>
   );
 }
