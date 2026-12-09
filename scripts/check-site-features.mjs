@@ -200,6 +200,9 @@ for (const f of walk(OUT)) {
   const sites = fs.readFileSync(path.join(ROOT, "src", "data", "swanson-reed-sites.ts"), "utf8");
   const hrefs = [...sites.matchAll(/href: "([^"]+)"/g)].map((m) => m[1]);
   for (const h of hrefs) if (!sr.includes(`href="${h}"`)) bad(`/partners/swanson-reed: does not link to ${h}`);
+  const flags = [...sr.matchAll(/<img[^>]*src="(\/brand\/flags\/v\d+\/[a-z]{2}\.svg)"/g)].map((m) => m[1]);
+  if (flags.length !== hrefs.length) bad(`/partners/swanson-reed: ${flags.length} flag image(s) for ${hrefs.length} site(s)`);
+  for (const fl of flags) if (!fs.existsSync(path.join(OUT, fl))) bad(`/partners/swanson-reed: the flag ${fl} is not in the build`);
   for (const [addr, file] of [["/partners", "partners.html"], ["/partners/swanson-reed", "partners/swanson-reed.html"]]) {
     const html = read(file);
     if (/<meta name="robots" content="[^"]*noindex/.test(html)) bad(`${addr}: noindex`);
@@ -216,7 +219,7 @@ for (const f of walk(OUT)) {
   const home = read("index.html");
   if (!/<header[\s\S]*?href="https:\/\/rdtaxcases\.com\/partners"[\s\S]*?<\/header>/.test(home)) bad("header: no link to the partners page");
   if (!/<footer[\s\S]*?href="https:\/\/rdtaxcases\.com\/partners"[\s\S]*?<\/footer>/.test(home)) bad("footer: no link to the partners page");
-  console.log(`partners: ${listed.length} on /partners (Swanson Reed first), ${srcs.length} logo file(s) under ${V}, ${hrefs.length} Swanson Reed site(s), logo strip on / and /about.`);
+  console.log(`partners: ${listed.length} on /partners (Swanson Reed first), ${srcs.length} logo file(s) under ${V}, ${hrefs.length} Swanson Reed site(s) with ${flags.length} flag image(s), logo strip on / and /about.`);
 }
 
 // list pages

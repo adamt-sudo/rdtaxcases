@@ -9,6 +9,12 @@ export const metadata = {
     "RDTAXCASES.com is a Swanson Reed database. Swanson Reed has an office or an affiliate in each of the countries listed, by region.",
 };
 
+/**
+ * The ISO code of a flag emoji ("🇨🇦" -> "ca"), which names its image in /brand/flags/v1/ (the circle-flags set, MIT,
+ * copied there by scripts/copy-flags.mjs). Emoji flags are not drawn on Windows, so the page shows the images instead.
+ */
+const flagCode = (flag: string) => [...flag].map((c) => String.fromCharCode(c.codePointAt(0)! - 0x1f1e6 + 97)).join("");
+
 /** The address shown for a site: its domain and path, without https:// and the closing slash. */
 const shown = (href: string) => href.replace(/^https?:\/\//, "").replace(/\/$/, "");
 
@@ -46,10 +52,17 @@ export default function SwansonReedPage() {
                   key={s.href}
                   className="flex items-center justify-between gap-4 border-b border-slate-100 py-2 text-sm"
                 >
-                  <span className="text-slate-800">
-                    <span aria-hidden="true" className="mr-2">
-                      {s.flag}
-                    </span>
+                  <span className="flex items-center gap-2 text-slate-800">
+                    {/* eslint-disable-next-line @next/next/no-img-element -- static export, images are not optimised */}
+                    <img
+                      src={`/brand/flags/v1/${flagCode(s.flag)}.svg`}
+                      alt=""
+                      width={20}
+                      height={20}
+                      loading="lazy"
+                      data-flag={flagCode(s.flag)}
+                      className="h-5 w-5 shrink-0"
+                    />
                     {s.country}
                   </span>
                   <a
