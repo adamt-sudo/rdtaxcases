@@ -27,6 +27,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       })),
     { url: absolute("/search"), lastModified: now, changeFrequency: "monthly", priority: 0.5 },
     { url: absolute("/about"), lastModified: now, changeFrequency: "yearly", priority: 0.3 },
+    { url: absolute("/partners"), lastModified: now, changeFrequency: "monthly", priority: 0.3 },
+    { url: absolute("/partners/swanson-reed"), lastModified: now, changeFrequency: "monthly", priority: 0.3 },
     { url: absolute("/contact"), lastModified: now, changeFrequency: "yearly", priority: 0.3 },
     { url: absolute("/copyright"), lastModified: now, changeFrequency: "yearly", priority: 0.3 },
   ];

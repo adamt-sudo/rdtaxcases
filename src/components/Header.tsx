@@ -56,6 +56,12 @@ export function Header() {
             About
           </SiteLink>
           <SiteLink
+            href="/partners"
+            className="text-sm font-medium text-slate-700 hover:text-blue-700"
+          >
+            Partners
+          </SiteLink>
+          <SiteLink
             href="/contact"
             className="text-sm font-medium text-slate-700 hover:text-blue-700"
           >

@@ -29,3 +29,30 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* The partner logo strip (src/components/PartnerCarousel.tsx): the track holds the logos twice and moves left by
+ * half its width, so the loop has no visible seam. It pauses on hover or keyboard focus, and stands still (and can be
+ * scrolled by hand) for visitors who ask for reduced motion. */
+@keyframes partner-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.partner-track {
+  animation: partner-scroll 70s linear infinite;
+}
+.partner-viewport:hover .partner-track,
+.partner-viewport:focus-within .partner-track {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .partner-viewport {
+    overflow-x: auto;
+  }
+  .partner-track {
+    animation: none;
+  }
+}
