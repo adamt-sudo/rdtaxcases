@@ -29,7 +29,9 @@ for (const [from, to] of files) {
     continue;
   }
   if (check) {
-    if (!fs.existsSync(to) || !fs.readFileSync(to).equals(fs.readFileSync(from))) {
+    // compared without line endings: a Windows checkout may turn LF into CRLF
+    const text = (f) => fs.readFileSync(f, "utf8").replace(/\r\n/g, "\n");
+    if (!fs.existsSync(to) || text(to) !== text(from)) {
       problems++;
       console.log(`::error::${path.relative(ROOT, to)} is missing or differs from circle-flags: run node scripts/copy-flags.mjs`);
     }
